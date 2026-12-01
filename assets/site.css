@@ -2,10 +2,10 @@
 VOICE: editorial de moda, calmo e seguro; muito ar, fotografia em primeiro plano.
 IDEA: o site se comporta como uma revista de agência: capa, editorial, lookbook, ficha técnica.
 PICTURE: fotos retangulares, sem recorte em arco, em grades de lookbook e faixas largas.
-COLOUR and TYPE: fundo branco, tinta quase preta, ouro do monograma AN; Bodoni Moda + Jost.
+COLOUR and TYPE: fundo branco, tinta quase preta, ouro do monograma AN; Playfair Display + Jost.
 LAYOUT: colunas de até 1240px, títulos grandes em caixa alta, filetes finos, etiquetas em pílula.
 */
-:root{color-scheme:light;--bg:#fff;--ink:#121212;--muted:#5c5850;--line:#e6e2db;--gold:#b08d57;--gold-ink:#7a5c2e;--soft:#f7f6f3;--serif:"Bodoni Moda",Didot,"Times New Roman",serif;--sans:"Jost",system-ui,sans-serif}
+:root{color-scheme:light;--bg:#fff;--ink:#121212;--muted:#5c5850;--line:#e6e2db;--gold:#b08d57;--gold-ink:#7a5c2e;--soft:#f7f6f3;--serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -25,7 +25,7 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
 .brand img{width:44px;height:auto}
 .brand span{display:grid;line-height:1}
-.brand b{font:500 19px/1 var(--serif);letter-spacing:.06em;text-transform:uppercase}
+.brand b{font:600 18px/1 var(--serif);letter-spacing:.06em;text-transform:uppercase}
 .brand small{font:500 10px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold-ink);margin-top:6px}
 .nav{display:flex;gap:26px}
 .nav a{text-decoration:none;font-size:15px;color:var(--muted);padding:8px 0;border-bottom:1px solid transparent}
@@ -50,17 +50,17 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
 .btn.gold:hover{background:#fff;color:var(--gold-ink)}
 .btn.sm{min-height:42px;padding:0 20px;font-size:14px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.pill{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border:1px solid currentColor;border-radius:999px;font:italic 400 14px/1 var(--serif);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border:1px solid currentColor;border-radius:999px;font:500 13px/1 var(--sans);letter-spacing:.02em;white-space:nowrap}
 .pill.gold{color:var(--gold-ink)}
 .pill.fill{background:var(--ink);color:#fff;border-color:var(--ink)}
 .link{font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
 .kicker{font:500 14px/1.4 var(--sans);color:var(--gold-ink);margin-bottom:18px}
 
 /* Type */
-.display{font-size:clamp(44px,7.4vw,108px);line-height:.98;letter-spacing:-.015em;text-transform:uppercase}
-.h2{font-size:clamp(36px,5vw,68px);line-height:1.02;letter-spacing:-.01em;text-transform:uppercase}
+.display{font-size:clamp(42px,6.8vw,100px);line-height:1.02;letter-spacing:-.01em;text-transform:uppercase;font-weight:500}
+.h2{font-size:clamp(34px,4.6vw,62px);line-height:1.06;letter-spacing:-.005em;text-transform:uppercase;font-weight:500}
 .h3{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
-.it{font-style:italic;text-transform:none}
+.it{font-style:italic;text-transform:none;font-weight:400}
 .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:var(--muted);max-width:56ch}
 .muted{color:var(--muted)}
 .small{font-size:15px}
@@ -80,7 +80,7 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
 .ph{position:relative;overflow:hidden;background:var(--soft)}
 .ph img{width:100%;height:100%;object-fit:cover}
 .ph.p34{aspect-ratio:3/4}.ph.p45{aspect-ratio:4/5}.ph.wide{aspect-ratio:16/7}.ph.sq{aspect-ratio:1}
-.ph figcaption{position:absolute;left:16px;bottom:16px;background:#fff;padding:0 14px;min-height:30px;display:flex;align-items:center;border-radius:999px;font:italic 14px var(--serif)}
+.ph figcaption{position:absolute;left:16px;bottom:16px;background:#fff;padding:0 14px;min-height:30px;display:flex;align-items:center;border-radius:999px;font:500 13px var(--sans)}
 
 /* Home hero */
 .hero{padding-top:clamp(36px,5vw,64px)}
@@ -228,6 +228,60 @@ details p{padding:0 0 24px;color:var(--muted);max-width:70ch}
 .wa svg{width:22px;height:22px}
 @media(max-width:600px){.wa span{display:none}.wa{padding:0 15px}}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+/* ---------- Motion ---------- */
+body{animation:pagein .6s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+.top .wrap{transition:height .35s ease}
+.top.scrolled{box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.top.scrolled .wrap{height:64px}
+.nav a{position:relative;border-bottom:0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.nav a:hover::after,.nav a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+.link{border-bottom:0;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1)}
+.link:hover{background-size:0 1px;background-position:100% 100%}
+.btn::after{content:"→";display:inline-block;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.btn:hover::after{transform:translateX(5px)}
+.pick .btn::after,.chips .btn::after{content:none}
+
+/* palavras dos títulos sobem de dentro de uma máscara */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.w>span{display:inline-block;transform:translateY(112%);transition:transform 1.05s cubic-bezier(.2,.75,.15,1);transition-delay:calc(var(--d,0)*55ms)}
+.split.in .w>span{transform:none}
+
+/* fotos se revelam com uma cortina e desaceleram o zoom */
+.ph.fx::after{content:"";position:absolute;inset:-1px;background:#fff;transform-origin:top;transition:transform 1.25s cubic-bezier(.7,0,.2,1);z-index:1;pointer-events:none}
+.ph.fx.in::after{transform:scaleY(0)}
+.ph.fx img{transform:scale(1.16);transition:transform 1.9s cubic-bezier(.2,.7,.2,1)}
+.ph.fx.in img{transform:none}
+.ph figcaption{z-index:2}
+.ph figcaption{opacity:0;transform:translateY(8px);transition:opacity .6s .9s,transform .6s .9s}
+.ph.fx.in figcaption,.ph:not(.fx) figcaption{opacity:1;transform:none}
+a.card:hover .ph.fx.in img,.pick:hover .ph.fx.in img,.ph.hov:hover img{transform:scale(1.05);transition-duration:1.1s}
+.hero .ph img{translate:0 var(--py,0px);scale:1.08}
+
+/* blocos entram em sequência */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*85ms)}
 .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
+.box,.price li,.rows li,details{transition:background-color .3s,border-color .3s}
+.box:hover{border-color:var(--ink)}
+.price li:hover{background:linear-gradient(90deg,var(--soft),transparent 70%)}
+
+/* faixa de texto em movimento */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:clamp(14px,2vw,22px);white-space:nowrap}
+.marquee div{display:inline-flex;gap:0;animation:marq 38s linear infinite}
+.marquee span{font:italic 400 clamp(26px,3.4vw,46px)/1 var(--serif);padding-inline:clamp(16px,2vw,28px)}
+.marquee span:nth-child(even){font-style:normal;color:var(--gold)}
+.marquee:hover div{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* contadores */
+.stats b{font-variant-numeric:tabular-nums}
+
+@media(prefers-reduced-motion:reduce){
+  body{animation:none}
+  .reveal,.w>span,.ph.fx img,.ph figcaption{opacity:1!important;transform:none!important;transition:none!important}
+  .ph.fx::after{display:none}
+  .hero .ph img{translate:none}
+  .marquee div{animation:none}
+  *{scroll-behavior:auto!important}
+}
