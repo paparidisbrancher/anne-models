@@ -50,3 +50,4 @@ Protótipo com 16 páginas, gerado por `python gerar.py`. Textos, contatos e lin
 - Escondido até ter material: "Quem passou por aqui" (3 depoimentos com foto e autorização de imagem).
 - Tirado: botão "Entrar na Hotmart" da Área do aluno (link de exemplo; ela não informou plataforma de aulas).
 - Páginas novas: Portal Lifestyle, Revista Fashion Models e Revista Krystal (em /servicos/), conferir textos com a Anne.
+- Nota: primeiro deploy via Cloudflare Workers Builds conectado em 2026-12-07.
