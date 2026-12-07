@@ -1,253 +1,284 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8">
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<base href="../">
 <title>Política de privacidade · Anne Models Management</title>
 <meta name="description" content="Como a Anne Models usa os dados do cadastro gratuito. Versão provisória, sujeita a revisão.">
 <link rel="canonical" href="https://annemodels.com.br/privacidade/">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anne Models Management">
-<meta property="og:title" content="Política de privacidade">
+<meta property="og:title" content="Política de privacidade · Anne Models Management">
 <meta property="og:description" content="Como a Anne Models usa os dados do cadastro gratuito. Versão provisória, sujeita a revisão.">
 <meta property="og:url" content="https://annemodels.com.br/privacidade/">
 <meta property="og:image" content="https://annemodels.com.br/img/anne-fundadora.jpg">
 <meta property="og:locale" content="pt_BR">
-<script>window.__resources = {"./SiteHeader.dc.html": "assets/dc/8ce65c08aaaf.html", "./SiteFooter.dc.html": "assets/dc/2b966bf7a7b3.html", "https://unpkg.com/react@18.3.1/umd/react.production.min.js": "assets/dc/d949f1c3687a.js", "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js": "assets/dc/35f4f974f4b2.js"};</script>
+<link rel="icon" href="../img/logo-an.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --branco:#ffffff; --off:#f7f5f1; --preto:#111110; --texto:#33322f; --cinza:#5c5a56;
+  --linha:#e6e2da; --dourado:#a97c2f; --dourado-claro:#c9a45c;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--branco);color:var(--preto);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h1{font-size:clamp(2.7rem,7.5vw,5.6rem);letter-spacing:-.015em;margin-top:1.2rem}
+h1 em,h2 em{font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.95rem 1.9rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:1px solid var(--preto);transition:background .35s,color .35s,transform .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-preto:hover{background:var(--dourado);border-color:var(--dourado)}
 
-<script src="assets/dc/8fe7df74405f.js"></script>
-<style>/* cabeçalho no celular sem rolagem lateral */@media (max-width:480px){div:has(>a[aria-label="Anne Models Management, início"]){gap:8px!important;width:calc(100% - 32px)!important}a[aria-label="Anne Models Management, início"]{gap:8px!important}a[aria-label="Anne Models Management, início"] img{width:34px!important}a[aria-label="Anne Models Management, início"]>span>span:first-child{letter-spacing:.2em!important}a[aria-label="Anne Models Management, início"]>span>span:last-child{letter-spacing:.34em!important}a[href="./#cadastro"][style*="min-height:44px"]{padding:10px 12px!important;letter-spacing:.08em!important}button[aria-expanded]{padding:10px!important;letter-spacing:.06em!important}}@media (max-width:400px){a[aria-label="Anne Models Management, início"]>span{display:none!important}}</style>
+/* Cabeçalho branco sólido */
+header{position:sticky;top:0;z-index:50;background:var(--branco);border-bottom:1px solid var(--linha)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.logo img{width:42px;height:42px;object-fit:contain}
+.logo b{font-family:var(--serif);font-weight:600;letter-spacing:.18em;font-size:1rem;display:block;line-height:1.1}
+.logo span span{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cinza)}
+.menu{display:flex;gap:2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.menu a{position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--dourado);transition:width .35s}
+.menu a:hover::after{width:100%}
+.nav .btn{padding:.7rem 1.4rem;white-space:nowrap}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:999px;width:44px;height:44px;cursor:pointer;place-items:center;flex-shrink:0}
+.menu-btn i{display:block;width:18px;height:1px;background:var(--preto);box-shadow:0 -6px 0 var(--preto),0 6px 0 var(--preto)}
+.drawer{display:none;border-top:1px solid var(--linha);background:var(--branco);padding:1.6rem 0 2rem}
+.drawer.aberto{display:block}
+.drawer-grade{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.drawer h4{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:.9rem;font-weight:500}
+.drawer a{display:block;padding:.32rem 0;color:var(--cinza)}
+.drawer a:hover{color:var(--preto)}
+@media(max-width:980px){.menu{display:none}.menu-btn{display:grid}.drawer-grade{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nav .btn{display:none}.drawer-grade{grid-template-columns:1fr}}
+
+/* Página legal — legibilidade primeiro, coluna estreita */
+.legal-pagina{padding:clamp(2.5rem,7vw,5rem) 0 clamp(3.5rem,8vw,6rem)}
+.coluna{width:min(760px,92vw);margin:0 auto}
+.crumb{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cinza)}
+.crumb a:hover{color:var(--dourado)}
+.aviso{margin-top:2rem;background:var(--off);border:1px solid var(--linha);border-left:2px solid var(--dourado);padding:1rem 1.3rem}
+.aviso p{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--texto)}
+.intro{margin-top:1.8rem;font-size:1.14rem;line-height:1.75;color:var(--texto);font-weight:400}
+.sumario{margin-top:2.6rem;border-top:1px solid var(--linha)}
+.sumario a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--linha);font-family:var(--serif);font-size:1.2rem;font-weight:500}
+.sumario a span{font-family:var(--sans);font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+.sumario a:hover{color:var(--dourado)}
+.clausula{margin-top:clamp(2.6rem,6vw,3.8rem);scroll-margin-top:110px}
+.clausula h2{font-size:clamp(1.7rem,4vw,2.3rem);padding-bottom:1rem;border-bottom:1px solid var(--linha);margin-bottom:1.3rem}
+.clausula p{font-size:1.06rem;line-height:1.8;color:var(--texto);font-weight:400}
+.clausula a{color:var(--preto);font-weight:500;border-bottom:1px solid var(--dourado);overflow-wrap:anywhere}
+.clausula a:hover{color:var(--dourado)}
+.relacionados{margin-top:clamp(3rem,7vw,4.5rem);border-top:1px solid var(--linha);padding-top:2rem;display:flex;flex-wrap:wrap;gap:.8rem 2.2rem}
+.relacionados a{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--dourado);padding-bottom:.25rem}
+.relacionados a:hover{color:var(--dourado)}
+
+/* Rodapé */
+footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
+.rodape{display:grid;grid-template-columns:1.3fr .9fr .9fr .9fr 1.1fr;gap:2.5rem}
+.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
+.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
+.rodape a:hover{color:var(--preto)}
+.rodape address{font-style:normal;color:var(--cinza);margin-top:.8rem}
+.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
+.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
+.legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
+.legal a[aria-current="page"]{color:var(--preto);font-weight:500}
+@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rodape{grid-template-columns:1fr}}
+
+/* WhatsApp na paleta */
+.whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
+.whats:hover{background:var(--dourado);transform:translateY(-3px)}
+.whats svg{width:26px;height:26px;fill:currentColor}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{
+  header,footer,.whats,.sumario,.relacionados{display:none}
+  .legal-pagina{padding:0}
+}
+
+/* correção fotos 2026-12-07: enquadramento/resolução */
+.hero-foto img,.hero-fotos img{transform:none!important;aspect-ratio:21/9;height:auto!important;max-height:760px;object-position:center 28%}
+.fundadora img,.talento img,.retratos img,.curso img,.cartao img,.pick img{object-position:center top}
+img[src*="krystal.jpg"],img[src*="fashionmodels.jpg"],img[src*="lifestyle.jpg"]{object-fit:contain!important;background:#fff}
+img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
+@media(max-width:640px){.hero-foto img,.hero-fotos img{aspect-ratio:16/10;object-position:center 25%}}
+</style>
 </head>
 <body>
-<x-dc>
-<helmet>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<style>/* math */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/d87a0deac186.woff2") format('woff2');
-  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
-}
-/* symbols */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/a2a51096aac0.woff2") format('woff2');
-  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/a186bed9b51d.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/2ad6213c0ab5.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* math */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/ddba751f560c.woff2") format('woff2');
-  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
-}
-/* symbols */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/8aabdfd3a112.woff2") format('woff2');
-  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/f156e4a7cef0.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/c032219ef636.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* math */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/ddba751f560c.woff2") format('woff2');
-  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
-}
-/* symbols */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/8aabdfd3a112.woff2") format('woff2');
-  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/f156e4a7cef0.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bodoni Moda';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/c032219ef636.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/dc/732ac61fdb7b.woff2") format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/dc/312ef2b80cef.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("assets/dc/7726a5cd6f3c.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/732ac61fdb7b.woff2") format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/312ef2b80cef.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/dc/7726a5cd6f3c.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/732ac61fdb7b.woff2") format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/312ef2b80cef.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Jost';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/dc/7726a5cd6f3c.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-</style>
-<script src="assets/dc/fff26d081c8d.js"></script>
-<style>
-html{scroll-behavior:smooth}
-body{margin:0;background:#ffffff;color:#3b3a37;font:400 17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-*,*::before,*::after{box-sizing:border-box}
-h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
-a{color:inherit;text-decoration-color:#b08d57;text-underline-offset:.2em}
-a:hover{text-decoration-color:currentColor}
-input,select,button,textarea{font:inherit}
-summary::-webkit-details-marker{display:none}
-::selection{background:#d9c29b;color:#3b3a37}
-</style>
-</helmet>
-<dc-import name="SiteHeader" atual="" hint-size="100%,70px" style="position:sticky;top:0;z-index:20;display:block"></dc-import>
-<main>
-<section style="background:#ffffff;padding:clamp(48px,7vw,104px) 0">
-  <div style="width:min(760px, calc(100% - 40px));margin:0 auto;display:grid;gap:22px">
-    <p style="font:500 12px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#80622a">Versão provisória, sujeita a revisão</p>
-    <h1 style="font:400 clamp(48px,7vw,88px)/.96 'Bodoni Moda',Didot,serif;letter-spacing:-.025em">Política de <em style="font-style:italic;color:#80622a">privacidade</em></h1>
-    <p style="font-size:18px;line-height:1.65;color:#3a3833">A Anne Models Management, CNPJ 49.330.189/0001-70, trata dados pessoais conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
-    <h2 style="font:400 32px/1.15 'Bodoni Moda',serif;margin-top:12px">Dados do cadastro</h2>
-    <p style="font-size:17px;line-height:1.65;color:#3a3833">No cadastro gratuito o site pede nome, data de nascimento, cidade, WhatsApp, dados do responsável quando houver, o que a pessoa quer ser, medidas e fotos. Esses dados servem somente para a agência entrar em contato sobre o cadastro. Não são vendidos nem usados para outra finalidade.</p>
-    <h2 style="font:400 32px/1.15 'Bodoni Moda',serif;margin-top:12px">Contato</h2>
-    <p style="font-size:17px;line-height:1.65;color:#3a3833">Para falar sobre os seus dados, pedir correção ou exclusão, escreva para <a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a>.</p>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="../" aria-label="Anne Models Management, página inicial">
+      <img src="../img/logo-an.png" alt="">
+      <span><b>ANNE MODELS</b><span>Management</span></span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../a-agencia/">A agência</a>
+      <a href="../cursos/">Cursos</a>
+      <a href="../servicos/">Serviços</a>
+      <a href="../castings/">Castings</a>
+      <a href="../fashion-trade/">Fashion Trade</a>
+      <a href="../contato/">Contato</a>
+    </nav>
+    <a class="btn btn-preto" href="../cadastro/">Cadastre-se grátis</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
   </div>
-</section>
+  <div class="drawer" id="drawer">
+    <div class="wrap drawer-grade">
+      <div>
+        <h4>Agência</h4>
+        <a href="../a-agencia/">A agência</a>
+        <a href="../staff/">Staff e filiados</a>
+        <a href="../castings/">Castings &amp; Booking</a>
+        <a href="../fashion-trade/">Fashion Trade</a>
+        <a href="../trofeu-top-model/">Troféu Top Model</a>
+        <a href="../trade-sales/">Trade Sales</a>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <a href="../cursos/">Todos os cursos</a>
+        <a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a>
+        <a href="../cursos/integracao-profissional/">Integração Profissional</a>
+        <a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a>
+        <a href="../area-do-aluno/">Área do aluno</a>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <a href="../servicos/">Serviços e preços</a>
+        <a href="../servicos/revista-krystal/">Revista Krystal</a>
+        <a href="../servicos/revista-fashion-models/">Revista Fashion Models</a>
+        <a href="../servicos/lifestyle/">Portal Lifestyle</a>
+      </div>
+      <div>
+        <h4>Comece aqui</h4>
+        <a href="../cadastro/">Cadastro gratuito</a>
+        <a href="../contato/">Contato</a>
+        <a href="./">Política de privacidade</a>
+        <a href="../termos/">Termos de uso</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="legal-pagina">
+    <div class="coluna">
+      <p class="crumb"><a href="../">Início</a> / Política de privacidade</p>
+      <h1>Política de <em>privacidade</em></h1>
+
+      <div class="aviso">
+        <p>Versão provisória, sujeita a revisão</p>
+      </div>
+
+      <p class="intro">A Anne Models Management, CNPJ 49.330.189/0001-70, trata dados pessoais conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+
+      <nav class="sumario" aria-label="Nesta página">
+        <a href="#dados-do-cadastro">Dados do cadastro <span>Ver</span></a>
+        <a href="#contato">Contato <span>Ver</span></a>
+      </nav>
+
+      <section class="clausula" id="dados-do-cadastro">
+        <h2>Dados do cadastro</h2>
+        <p>No cadastro gratuito o site pede nome, data de nascimento, cidade, WhatsApp, dados do responsável quando houver, o que a pessoa quer ser, medidas e fotos. Esses dados servem somente para a agência entrar em contato sobre o cadastro. Não são vendidos nem usados para outra finalidade.</p>
+      </section>
+
+      <section class="clausula" id="contato">
+        <h2>Contato</h2>
+        <p>Para falar sobre os seus dados, pedir correção ou exclusão, escreva para <a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a>.</p>
+      </section>
+
+      <nav class="relacionados" aria-label="Páginas relacionadas">
+        <a href="../termos/">Termos de uso</a>
+        <a href="../cadastro/">Cadastro gratuito</a>
+        <a href="../contato/">Contato</a>
+      </nav>
+    </div>
+  </div>
 </main>
-<dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
-<a href="https://wa.me/5531996589729" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" style="position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:999px;background:#1a7f45;color:#fff;text-decoration:none;font:500 13px/1 Jost,sans-serif;letter-spacing:.03em;box-shadow:0 8px 24px rgba(0,0,0,.22)" style-hover="background:#14663a"><span style="width:8px;height:8px;border-radius:50%;background:#8be3b0"></span>WhatsApp</a>
-</x-dc>
-<script type="text/x-dc" data-dc-script="">
-class Component extends DCLogic {
-  renderVals() { return {}; }
-}
+
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <p class="marca">Anne Models<br>Management</p>
+        <p class="lema">Management · national · international · since 1995</p>
+      </div>
+      <div>
+        <h4>Agência</h4>
+        <ul>
+          <li><a href="../a-agencia/">A agência</a></li>
+          <li><a href="../staff/">Staff e filiados</a></li>
+          <li><a href="../castings/">Castings &amp; Booking</a></li>
+          <li><a href="../fashion-trade/">Fashion Trade</a></li>
+          <li><a href="../trofeu-top-model/">Troféu Top Model</a></li>
+          <li><a href="../trade-sales/">Trade Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <ul>
+          <li><a href="../cursos/">Todos os cursos</a></li>
+          <li><a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
+          <li><a href="../cursos/integracao-profissional/">Integração Profissional</a></li>
+          <li><a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
+          <li><a href="../area-do-aluno/">Área do aluno</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <ul>
+          <li><a href="../servicos/">Serviços e preços</a></li>
+          <li><a href="../servicos/revista-krystal/">Revista Krystal</a></li>
+          <li><a href="../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
+          <li><a href="../servicos/lifestyle/">Portal Lifestyle</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato e redes</h4>
+        <ul>
+          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
+          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/annemodelsmanagement">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
+        </ul>
+        <address>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+      </div>
+    </div>
+    <div class="legal">
+      <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
+      <span><a href="./" aria-current="page">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="whats" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+</a>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
+  if(btn&&drawer){btn.addEventListener('click',function(){
+    var aberto=drawer.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.setAttribute('aria-label',aberto?'Fechar menu':'Abrir menu');
+  });}
+})();
 </script>
-</body></html>
+</body>
+</html>

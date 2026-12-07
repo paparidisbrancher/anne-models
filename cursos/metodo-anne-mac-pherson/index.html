@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Método Anne Mac Pherson · Anne Models Management</title>
 <meta name="description" content="Formação profissional de modelos, manequins e atores com Certificado de Capacitação Técnica (CCT).">
@@ -11,92 +11,361 @@
 <meta property="og:title" content="Método Anne Mac Pherson · Anne Models Management">
 <meta property="og:description" content="Formação profissional de modelos, manequins e atores com Certificado de Capacitação Técnica (CCT).">
 <meta property="og:url" content="https://annemodels.com.br/cursos/metodo-anne-mac-pherson/">
-<meta property="og:image" content="https://annemodels.com.br/img/anne-fundadora.jpg">
+<meta property="og:image" content="https://annemodels.com.br/img/curso1.jpg">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../../img/logo-an.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--branco:#fff;--off:#f7f5f1;--preto:#111110;--cinza:#5c5a56;--linha:#e6e2da;--dourado:#a97c2f;--dourado-claro:#c9a45c;--serif:"Playfair Display",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--branco);color:var(--preto);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h1{font-size:clamp(2.7rem,7.5vw,5.8rem);letter-spacing:-.015em;margin-top:1.1rem}
+h2{font-size:clamp(2rem,5.2vw,3.6rem);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.95rem 1.9rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:1px solid var(--preto);transition:background .35s,color .35s,transform .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-preto:hover{background:var(--dourado);border-color:var(--dourado)}
+.btn-linha{background:transparent;color:var(--preto)}
+.btn-linha:hover{background:var(--preto);color:#fff}
+.link-seta{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--dourado);padding-bottom:.25rem}
+.link-seta:hover{color:var(--dourado)}
+header{position:sticky;top:0;z-index:50;background:var(--branco);border-bottom:1px solid var(--linha)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo img{width:42px;height:42px;object-fit:contain}
+.logo b{font-family:var(--serif);font-weight:600;letter-spacing:.18em;font-size:1rem;display:block;line-height:1.1}
+.logo span{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cinza)}
+.menu{display:flex;gap:2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.menu a{position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--dourado);transition:width .35s}
+.menu a:hover::after,.menu a.ativo::after{width:100%}
+.menu a.ativo{color:var(--dourado)}
+.nav .btn{padding:.7rem 1.4rem}
+@media(max-width:900px){.menu{display:none}}
+.migalha{padding:1.4rem 0 0;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza)}
+.migalha a:hover{color:var(--dourado)}
+.migalha i{color:var(--dourado);font-style:normal;margin:0 .7rem}
+.hero{padding:clamp(2rem,5vw,4rem) 0 0}
+.hero-grade{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:end}
+.hero .sub{color:var(--cinza);font-size:1.08rem;max-width:40ch;padding-bottom:.6rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.hero-foto{margin-top:clamp(2rem,5vw,3.5rem);overflow:hidden}
+.hero-foto img{width:100%;height:min(72vh,700px);object-fit:cover;object-position:center 25%;filter:grayscale(.25) contrast(1.03);transform:scale(1.04);transition:transform 2.4s cubic-bezier(.19,1,.22,1)}
+body.pronto .hero-foto img{transform:scale(1)}
+@media(max-width:820px){.hero-grade{grid-template-columns:1fr}.hero .sub{max-width:56ch}.hero-foto img{height:58vh}}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.bloco-off{background:var(--off)}
+.cabeca{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:end;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.cabeca p{color:var(--cinza);max-width:46ch}
+.cabeca .kicker{margin-bottom:.8rem}
+@media(max-width:820px){.cabeca{grid-template-columns:1fr}}
+/* cartões de curso */
+.cursos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.curso figure{overflow:hidden;margin-bottom:1.3rem}
+.curso img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform 1.2s cubic-bezier(.19,1,.22,1),filter 1.2s;filter:grayscale(.35)}
+.curso:hover img{transform:scale(1.05);filter:grayscale(0)}
+.curso h3{font-size:1.55rem;margin:.5rem 0 .6rem}
+.curso p{color:var(--cinza);margin-bottom:1rem}
+.lista{list-style:none;margin:0 0 1.4rem;border-top:1px solid var(--linha)}
+.lista li{padding:.65rem 0 .65rem 1.4rem;border-bottom:1px solid var(--linha);position:relative}
+.lista li::before{content:"—";position:absolute;left:0;color:var(--dourado)}
+@media(max-width:820px){.cursos{grid-template-columns:1fr}.curso img{aspect-ratio:4/5}}
+/* comparação */
+.compara{width:100%;border-collapse:collapse;background:var(--branco);border:1px solid var(--linha)}
+.compara th{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dourado);font-weight:500;text-align:left;padding:1.1rem 1.3rem;border-bottom:1px solid var(--linha)}
+.compara td{padding:1.3rem;border-bottom:1px solid var(--linha);color:var(--cinza);vertical-align:top}
+.compara td:first-child{font-family:var(--serif);font-size:1.25rem;color:var(--preto);line-height:1.25}
+.compara tr:last-child td{border-bottom:0}
+.compara a:hover{color:var(--dourado)}
+@media(max-width:820px){.compara thead{display:none}.compara,.compara tbody,.compara tr,.compara td{display:block}.compara tr{border-bottom:1px solid var(--linha);padding:.6rem 0}.compara td{border-bottom:0;padding:.45rem 1.3rem}}
+.aluno{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:2.2rem}
+.aluno p{font-family:var(--serif);font-size:1.5rem}
+/* informações / para quem */
+.infos{border-bottom:1px solid var(--linha)}
+.infos-grade{display:grid;grid-template-columns:repeat(4,1fr)}
+.info{padding:2.2rem 1.4rem 2.2rem;border-left:1px solid var(--linha)}
+.info:first-child{border-left:0;padding-left:0}
+.info span{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dourado);font-weight:500;display:block;margin-bottom:.5rem}
+.info b{font-family:var(--serif);font-weight:500;font-size:clamp(1.15rem,2.2vw,1.6rem);line-height:1.25;display:block}
+@media(max-width:820px){.infos-grade{grid-template-columns:1fr 1fr}.info{border-left:0;padding-left:0}}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.duas h3,.tres h3{font-size:1.6rem;margin:.6rem 0 .7rem}
+.duas p,.tres p{color:var(--cinza);max-width:52ch}
+@media(max-width:820px){.duas,.tres{grid-template-columns:1fr}}
+/* módulos numerados */
+.modulos{list-style:none;border-top:1px solid var(--linha)}
+.modulos li{display:grid;grid-template-columns:5rem 1fr 1.2fr;gap:1.5rem;align-items:baseline;padding:1.4rem 0;border-bottom:1px solid var(--linha)}
+.modulos .num{font-family:var(--serif);font-style:italic;color:var(--dourado);font-size:1.3rem}
+.modulos h3{font-size:1.4rem}
+.modulos p{color:var(--cinza)}
+@media(max-width:820px){.modulos li{grid-template-columns:3rem 1fr}.modulos p{grid-column:2}}
+/* inscrição / preço */
+.inscricao{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.preco{font-family:var(--serif);font-size:clamp(3rem,7vw,5rem);line-height:1;margin:1rem 0}
+.inscricao .texto{color:var(--cinza);max-width:50ch;margin-bottom:1.2rem}
+.cartao{background:var(--branco);border:1px solid var(--linha);padding:clamp(1.8rem,4vw,3rem)}
+.cartao h3{font-size:1.8rem;margin:.7rem 0 1.2rem}
+@media(max-width:820px){.inscricao{grid-template-columns:1fr}}
+/* agenda / evento */
+.evento-grade{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.evento-grade figure{overflow:hidden;margin-top:2rem}
+.evento-grade figure img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(.2)}
+.agenda{list-style:none;border-top:1px solid var(--linha)}
+.agenda li{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding:1.3rem 0;border-bottom:1px solid var(--linha)}
+.agenda span{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);font-weight:500;padding-top:.35rem}
+.agenda h3{font-size:1.35rem;margin-bottom:.35rem}
+.agenda p{color:var(--cinza)}
+@media(max-width:820px){.evento-grade{grid-template-columns:1fr}.agenda li{grid-template-columns:1fr;gap:.3rem}}
+/* Milão */
+.milao{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.milao figure{overflow:hidden}
+.milao figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.milao .texto{color:var(--cinza);max-width:52ch;margin:1.1rem 0 1.6rem}
+.milao .nota{color:var(--cinza);font-size:.94rem;margin:0 0 1.8rem}
+@media(max-width:820px){.milao{grid-template-columns:1fr}}
+/* CTA final */
+.cta-final{text-align:left}
+.cta-final p{color:var(--cinza);max-width:48ch;margin:1.2rem 0 2rem}
+/* rodapé */
+footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
+.rodape{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:2.2rem}
+.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
+.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
+.rodape a:hover{color:var(--preto)}
+.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
+.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
+.legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
+@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
+.whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
+.whats:hover{background:var(--dourado);transform:translateY(-3px)}
+.whats svg{width:26px;height:26px;fill:currentColor}
+.js .revela{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.19,1,.22,1)}
+.js .revela.visivel{opacity:1;transform:none}
+/* apostila */
+.apostila .ap-capa{width:min(560px,100%);margin:0 auto 3rem;border:1px solid var(--linha)}
+.ap-sumario{margin-bottom:3.5rem}
+.ap-sumario .eyebrow,.ap-txt .eyebrow,.ap-fim .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+.ap-sumario ol{list-style:none;margin-top:1.2rem;border-top:1px solid var(--linha)}
+.ap-sumario li{border-bottom:1px solid var(--linha)}
+.ap-sumario a{display:flex;gap:1.4rem;align-items:baseline;padding:1rem 0;font-family:var(--serif);font-size:1.3rem}
+.ap-sumario a:hover{color:var(--dourado)}
+.ap-sumario span{font-style:italic;color:var(--dourado);font-size:1rem}
+.ap-mod{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:start;padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--linha)}
+.ap-cover{position:sticky;top:110px;overflow:hidden}
+.ap-cover img{width:100%;aspect-ratio:896/1036;object-fit:cover}
+.ap-txt{max-width:68ch}
+.ap-txt h2{font-size:clamp(1.9rem,4.5vw,3rem);margin:.7rem 0 1.4rem}
+.ap-txt h3{font-size:1.35rem;margin:2rem 0 .6rem}
+.ap-txt p{color:#3a3833;margin-bottom:1rem}
+.ap-fim{border-top:1px solid var(--linha);padding-top:2.5rem;color:var(--cinza)}
+.ap-fim p{margin-bottom:.4rem}
+.ap-fim .note{font-size:.88rem;margin-top:1rem}
+@media(max-width:820px){.ap-mod{grid-template-columns:1fr}.ap-cover{position:static;max-width:360px}}
+@media print{header,footer,.whats,.no-print{display:none!important}.ap-mod{display:block}.ap-cover{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .revela{opacity:1;transform:none}.hero-foto img{transform:none}}
+
+/* correção fotos 2026-12-07: enquadramento/resolução */
+.hero-foto img,.hero-fotos img{transform:none!important;aspect-ratio:21/9;height:auto!important;max-height:760px;object-position:center 28%}
+.fundadora img,.talento img,.retratos img,.curso img,.cartao img,.pick img{object-position:center top}
+img[src*="krystal.jpg"],img[src*="fashionmodels.jpg"],img[src*="lifestyle.jpg"]{object-fit:contain!important;background:#fff}
+img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
+@media(max-width:640px){.hero-foto img,.hero-fotos img{aspect-ratio:16/10;object-position:center 25%}}
+</style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="../../index.html" aria-label="Anne Models Management, página inicial">
-      <img src="../../img/logo-an.png" alt="" width="44" height="35">
-      <span><b>Anne Models</b><small>Management</small></span>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="../../" aria-label="Anne Models Management">
+      <img src="../../img/logo-an.png" alt="">
+      <span><b>ANNE MODELS</b><span>Management</span></span>
     </a>
-    <nav class="nav" aria-label="Principal"><a href="../../a-agencia/index.html">A agência</a><a href="../../cursos/index.html" aria-current=page>Cursos</a><a href="../../servicos/index.html">Serviços</a><a href="../../castings/index.html">Castings</a><a href="../../fashion-trade/index.html">Fashion Trade</a><a href="../../contato/index.html">Contato</a></nav>
-    <a class="btn sm" href="../../cadastro/index.html">Cadastre-se grátis</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
+    <nav class="menu" aria-label="Principal">
+      <a href="../../a-agencia/">A agência</a>
+      <a class="ativo" href="../../cursos/" aria-current="page">Cursos</a>
+      <a href="../../servicos/">Serviços</a>
+      <a href="../../castings/">Castings</a>
+      <a href="../../fashion-trade/">Fashion Trade</a>
+      <a href="../../contato/">Contato</a>
+    </nav>
+    <a class="btn btn-preto" href="../../cadastro/">Cadastre-se grátis</a>
   </div>
-  <div class="drawer" id="drawer"><div class="wrap"><div><h4>Agência</h4><a href="../../a-agencia/index.html">A agência</a><a href="../../staff/index.html">Staff e filiados</a><a href="../../castings/index.html">Castings & Booking</a><a href="../../fashion-trade/index.html">Fashion Trade</a><a href="../../trofeu-top-model/index.html">Troféu Top Model</a><a href="../../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../../cursos/index.html">Todos os cursos</a><a href="../../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../../servicos/index.html">Serviços e preços</a><a href="../../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../../servicos/lifestyle/index.html">Portal Lifestyle</a></div><div><h4>Comece aqui</h4><a href="../../cadastro/index.html">Cadastro gratuito</a><a href="../../contato/index.html">Contato</a></div></div></div>
 </header>
 <main>
 
-<section class="phead"><div class="wrap"><div class="grid">
-<div><p class="crumb"><a href="../../index.html">Início</a> / <a href="../../cursos/index.html">Cursos</a> / Modelos, manequins e atores</p><h1 class="display">Método <span class="it">Anne Mac Pherson</span></h1></div>
-<div><p class="lead">Formação profissional completa para modelos, manequins e atores, que leva ao Certificado de Capacitação Técnica (CCT), usado para tirar o registro profissional (RPMT) e assinar contratos.</p><div class="btns" style="margin-top:24px"><a class="btn" href="#inscricao">Quero me inscrever</a><a class="btn line" href="../../cadastro/index.html">Cadastro gratuito</a></div></div></div></div></section>
-<section><div class="wrap">
-  <div class="facts"><div><small>Duração</small><b>3 a 6 meses</b></div><div><small>Formato</small><b>Virtual, com videoaulas e apostila</b></div><div><small>Encerramento</small><b>Fim de semana presencial no Fashion Trade</b></div><div><small>Certificado</small><b>CCT, para tirar o RPMT</b></div></div>
-</div></section>
-<section class="band"><div class="wrap g2">
-  <figure class="ph p34 reveal" style="margin:0"><img src="../../img/curso1.jpg" alt="Modelo posando em estúdio" loading="lazy"></figure>
-  <div class="reveal" style="display:grid;gap:36px">
-    <div><p class="kicker">Para quem é</p><p style="font:400 clamp(22px,2.2vw,28px)/1.35 var(--serif)">Para quem quer atuar como modelo, manequim ou ator, de crianças a adultos. Menores participam com um responsável, que acompanha todas as etapas.</p></div>
-    <div><p class="kicker">Objetivo</p><p style="font:400 clamp(22px,2.2vw,28px)/1.35 var(--serif)">Preparar o aluno para o mercado da moda e da publicidade e conquistar o CCT.</p></div>
-  </div>
-</div></section>
-<section class="band rule" id="programa"><div class="wrap">
-  <div class="head"><h2 class="h2">Os 11 <span class="it">módulos</span></h2><p><a class="link" href="https://www.annemodels.com.br/cursos/metodo-anne-mac-pherson/apostila/">Ler a apostila</a> &nbsp;·&nbsp; <a class="link" href="https://www.annemodels.com.br/arquivos/contrato-metodo-anne-mac-pherson.pdf?v=20261201">Contrato do curso (PDF)</a></p></div>
-  <div class="mods"><div><em>1</em><span><b>Automaquiagem</b><span>Passarela, ensaio, eventos e dia a dia</span></span></div><div><em>2</em><span><b>Etiqueta social e profissional</b><span>Eventos, entrevistas, reuniões e redes sociais</span></span></div><div><em>3</em><span><b>Cuidados físicos e postura</b><span>Pele, cabelo, corpo, flexibilidade e saúde</span></span></div><div><em>4</em><span><b>Passarela</b><span>Caminhada, ritmo, parada, virada, entrada e saída</span></span></div><div><em>5</em><span><b>Expressões faciais e corporais</b><span>Olhar, emoção e postura para foto e passarela</span></span></div><div><em>6</em><span><b>História da moda</b><span>Estilistas, movimentos, tendências e mercado</span></span></div><div><em>7</em><span><b>A carreira do modelo</b><span>Castings, agências, contratos, direitos e deveres</span></span></div><div><em>8</em><span><b>Preparação psicológica</b><span>Autoconfiança, pressão, rejeição e saúde mental</span></span></div><div><em>9</em><span><b>Dicionário do modelo</b><span>Termos técnicos e a linguagem do mercado</span></span></div><div><em>10</em><span><b>Prova e tarefas</b><span>Avaliação teórica e tarefas de cada módulo</span></span></div><div><em>11</em><span><b>Certificado</b><span>Capacitação técnica, entregue no encerramento</span></span></div></div>
-</div></section>
-<section class="band rule" id="inscricao"><div class="wrap g2" style="align-items:start">
-  <div class="box ink">
-    <p class="kicker" style="margin:0">Formação profissional de modelos</p>
-    <p style="font:400 clamp(48px,6vw,76px)/1 var(--serif);white-space:nowrap">R$ 5.500</p>
-    <p class="muted">Curso virtual de 3 a 6 meses, com encerramento num fim de semana no Fashion Trade. Transporte, hospedagem e alimentação do aluno e de um acompanhante são pagos à parte.</p>
-    <p class="muted small">A inscrição é feita pelo WhatsApp.</p>
-    <div class="btns" style="margin-top:8px"><a class="btn gold" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20me%20inscrever%20no%20M%C3%A9todo%20Anne%20Mac%20Pherson.">Inscrever-se pelo WhatsApp</a></div>
-  </div>
-  <div><h2 class="h3" style="margin-bottom:18px">O que está incluído</h2><ul class="ticks">
-    <li>Camiseta da agência (uniforme)</li><li>Book fotográfico</li><li>Composite em PDF e imagem</li><li>Apostila em PDF e impressa</li><li>Áudios complementares em podcast</li>
-    <li>Acesso vitalício à página do aluno, com videoaulas e todo o material</li><li>Participação no Fashion Trade, o encerramento do curso</li><li>Certificado em PDF e impresso</li><li>Um ano de agenciamento com as mesas de booking nacional e internacional</li></ul></div>
-</div></section>
-<section class="band rule"><div class="wrap g2" style="align-items:start">
-  <div><h2 class="h2">Um fim de semana no <span class="it">Fashion Trade</span></h2><figure class="ph p45" style="margin:32px 0 0"><img src="../../img/ft2.jpg" alt="Modelo com vestido dourado na passarela" loading="lazy"></figure></div>
-  <div><ol class="tl">
-    <li><time>Sexta, 19h às 22h</time><span><b>Encontro</b><span class="muted">Entrega das camisetas, networking e apresentações.</span></span></li>
-    <li><time>Sábado, manhã</time><span><b>Fotos</b><span class="muted">Sessão de book e composite.</span></span></li>
-    <li><time>Sábado, tarde</time><span><b>Treino</b><span class="muted">Coreografia, técnicas de passarela e vídeos comerciais.</span></span></li>
-    <li><time>Domingo, manhã</time><span><b>Camarim</b><span class="muted">Produção de cabelo e maquiagem.</span></span></li>
-    <li><time>Domingo, 14h às 18h</time><span><b>Desfiles e certificados</b><span class="muted">Camiseta da agência e jeans; tributo “Luxo no Lixo” aos estilistas; look de estilista ou marca; trajes de casting. Depois, a entrega dos certificados.</span></span></li>
-  </ol><div class="btns"><a class="btn line" href="../../fashion-trade/index.html">Sobre o evento</a></div></div>
-</div></section>
-<section class="band cta"><div class="wrap reveal"><h2 class="display">Pronto para <span class="it">começar?</span></h2><p class="lead">Fale com a equipe sobre a inscrição e as próximas turmas.</p><div class="btns"><a class="btn gold" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20me%20inscrever%20no%20M%C3%A9todo%20Anne%20Mac%20Pherson.">Falar sobre a inscrição</a><a class="btn line" href="../../cursos/index.html">Ver os outros cursos</a></div></div></section>
-
-</main>
-<footer class="foot">
   <div class="wrap">
-    <div class="foot-word">Anne Models<small>Management · national · international · since 1995</small></div>
-    <div class="foot-cols">
-      <div><h4>Agência</h4><a href="../../a-agencia/index.html">A agência</a><a href="../../staff/index.html">Staff e filiados</a><a href="../../castings/index.html">Castings & Booking</a><a href="../../fashion-trade/index.html">Fashion Trade</a><a href="../../trofeu-top-model/index.html">Troféu Top Model</a><a href="../../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../../cursos/index.html">Todos os cursos</a><a href="../../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../../servicos/index.html">Serviços e preços</a><a href="../../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../../servicos/lifestyle/index.html">Portal Lifestyle</a></div>
-      <div><h4>Contato e redes</h4>
-        <a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a>
-        <a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a>
-        <a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a>
-        <a href="https://www.facebook.com/annemodelsmanagement">Facebook</a>
-        <a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a>
-        <address style="margin-top:14px">Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+    <p class="migalha"><a href="../../">Início</a><i>/</i><a href="../../cursos/">Cursos</a><i>/</i>Modelos, manequins e atores</p>
+    <div class="hero">
+      <div class="hero-grade">
+        <div>
+          <p class="kicker">Modelos, manequins e atores</p>
+          <h1>Método <em>Anne Mac Pherson</em></h1>
+        </div>
+        <div>
+          <p class="sub">Formação profissional completa para modelos, manequins e atores, que leva ao Certificado de Capacitação Técnica (CCT), usado para tirar o registro profissional (RPMT) e assinar contratos.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-preto" href="#inscricao">Quero me inscrever</a>
+            <a class="btn btn-linha" href="../../cadastro/">Cadastro gratuito</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-foto"><img src="../../img/curso1.jpg" alt="Modelo posando em estúdio"></figure>
+    </div>
+    <div class="infos">
+      <div class="infos-grade">
+        <div class="info revela"><span>Duração</span><b>3 a 6 meses</b></div>
+        <div class="info revela"><span>Formato</span><b>Virtual, com videoaulas e apostila</b></div>
+        <div class="info revela"><span>Encerramento</span><b>Fim de semana presencial no Fashion Trade</b></div>
+        <div class="info revela"><span>Certificado</span><b>CCT, para tirar o RPMT</b></div>
       </div>
     </div>
-    <div class="foot-legal">
+  </div>
+  <section>
+    <div class="wrap duas">
+      <div class="revela">
+        <p class="kicker">Para quem é</p>
+        <h3>De crianças a adultos</h3>
+        <p>Para quem quer atuar como modelo, manequim ou ator, de crianças a adultos. Menores participam com um responsável, que acompanha todas as etapas.</p>
+      </div>
+      <div class="revela">
+        <p class="kicker">Objetivo</p>
+        <h3>Preparar para o mercado</h3>
+        <p>Preparar o aluno para o mercado da moda e da publicidade e conquistar o CCT.</p>
+      </div>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cabeca revela">
+        <div>
+          <p class="kicker">Programa</p>
+          <h2>Os 11 <em>módulos</em></h2>
+        </div>
+        <p><a class="link-seta" href="apostila/">Ler a apostila</a> &nbsp;·&nbsp; <a class="link-seta" href="https://www.annemodels.com.br/arquivos/contrato-metodo-anne-mac-pherson.pdf?v=20261201">Contrato do curso (PDF)</a></p>
+      </div>
+      <ol class="modulos"><li class="revela"><span class="num">1</span><h3>Automaquiagem</h3><p>Passarela, ensaio, eventos e dia a dia</p></li><li class="revela"><span class="num">2</span><h3>Etiqueta social e profissional</h3><p>Eventos, entrevistas, reuniões e redes sociais</p></li><li class="revela"><span class="num">3</span><h3>Cuidados físicos e postura</h3><p>Pele, cabelo, corpo, flexibilidade e saúde</p></li><li class="revela"><span class="num">4</span><h3>Passarela</h3><p>Caminhada, ritmo, parada, virada, entrada e saída</p></li><li class="revela"><span class="num">5</span><h3>Expressões faciais e corporais</h3><p>Olhar, emoção e postura para foto e passarela</p></li><li class="revela"><span class="num">6</span><h3>História da moda</h3><p>Estilistas, movimentos, tendências e mercado</p></li><li class="revela"><span class="num">7</span><h3>A carreira do modelo</h3><p>Castings, agências, contratos, direitos e deveres</p></li><li class="revela"><span class="num">8</span><h3>Preparação psicológica</h3><p>Autoconfiança, pressão, rejeição e saúde mental</p></li><li class="revela"><span class="num">9</span><h3>Dicionário do modelo</h3><p>Termos técnicos e a linguagem do mercado</p></li><li class="revela"><span class="num">10</span><h3>Prova e tarefas</h3><p>Avaliação teórica e tarefas de cada módulo</p></li><li class="revela"><span class="num">11</span><h3>Certificado</h3><p>Capacitação técnica, entregue no encerramento</p></li></ol>
+    </div>
+  </section>
+  <section id="inscricao" class="bloco-off">
+    <div class="wrap inscricao">
+      <div class="revela">
+        <p class="kicker">Inscrição</p>
+        <h2>Formação profissional <em>de modelos</em></h2>
+        <p class="preco">R$ 5.500</p>
+        <p class="texto">Curso virtual de 3 a 6 meses, com encerramento num fim de semana no Fashion Trade. Transporte, hospedagem e alimentação do aluno e de um acompanhante são pagos à parte.</p>
+        <p class="texto">A inscrição é feita pelo WhatsApp.</p>
+        <a class="btn btn-preto" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20me%20inscrever%20no%20M%C3%A9todo%20Anne%20Mac%20Pherson.">Inscrever-se pelo WhatsApp</a>
+      </div>
+      <article class="cartao revela">
+        <p class="kicker">O que está incluído</p>
+        <h3>Tudo no mesmo valor</h3>
+        <ul class="lista"><li>Camiseta da agência (uniforme)</li><li>Book fotográfico</li><li>Composite em PDF e imagem</li><li>Apostila em PDF e impressa</li><li>Áudios complementares em podcast</li><li>Acesso vitalício à página do aluno, com videoaulas e todo o material</li><li>Participação no Fashion Trade, o encerramento do curso</li><li>Certificado em PDF e impresso</li><li>Um ano de agenciamento com as mesas de booking nacional e internacional</li></ul>
+      </article>
+    </div>
+  </section>
+  <section>
+    <div class="wrap evento-grade">
+      <div class="revela">
+        <p class="kicker">Encerramento</p>
+        <h2>Um fim de semana no <em>Fashion Trade</em></h2>
+        <figure><img src="../../img/passarela-dourada.jpg" alt="Modelo com vestido dourado na passarela" loading="lazy"></figure>
+      </div>
+      <div>
+        <ul class="agenda"><li class="revela"><span>Sexta, 19h às 22h</span><div><h3>Encontro</h3><p>Entrega das camisetas, networking e apresentações.</p></div></li><li class="revela"><span>Sábado, manhã</span><div><h3>Fotos</h3><p>Sessão de book e composite.</p></div></li><li class="revela"><span>Sábado, tarde</span><div><h3>Treino</h3><p>Coreografia, técnicas de passarela e vídeos comerciais.</p></div></li><li class="revela"><span>Domingo, manhã</span><div><h3>Camarim</h3><p>Produção de cabelo e maquiagem.</p></div></li><li class="revela"><span>Domingo, 14h às 18h</span><div><h3>Desfiles e certificados</h3><p>Camiseta da agência e jeans; tributo “Luxo no Lixo” aos estilistas; look de estilista ou marca; trajes de casting. Depois, a entrega dos certificados.</p></div></li></ul>
+        <p style="margin-top:1.8rem" class="revela"><a class="link-seta" href="../../fashion-trade/">Sobre o evento</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="bloco-off">
+    <div class="wrap cta-final revela">
+      <h2>Pronto para <em>começar?</em></h2>
+      <p>Fale com a equipe sobre a inscrição e as próximas turmas.</p>
+      <div class="hero-ctas" style="margin-top:0">
+        <a class="btn btn-preto" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20me%20inscrever%20no%20M%C3%A9todo%20Anne%20Mac%20Pherson.">Falar sobre a inscrição</a>
+        <a class="btn btn-linha" href="../../cursos/">Ver os outros cursos</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <p class="marca">Anne Models<br>Management</p>
+        <p class="lema">Management · national · international · since 1995</p>
+      </div>
+      <div>
+        <h4>Agência</h4>
+        <ul>
+          <li><a href="../../a-agencia/">A agência</a></li>
+          <li><a href="../../staff/">Staff e filiados</a></li>
+          <li><a href="../../castings/">Castings &amp; Booking</a></li>
+          <li><a href="../../fashion-trade/">Fashion Trade</a></li>
+          <li><a href="../../trofeu-top-model/">Troféu Top Model</a></li>
+          <li><a href="../../trade-sales/">Trade Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <ul>
+          <li><a href="../../cursos/">Todos os cursos</a></li>
+          <li><a href="../../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
+          <li><a href="../../cursos/integracao-profissional/">Integração Profissional</a></li>
+          <li><a href="../../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
+          <li><a href="../../area-do-aluno/">Área do aluno</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <ul>
+          <li><a href="../../servicos/">Serviços e preços</a></li>
+          <li><a href="../../servicos/revista-krystal/">Revista Krystal</a></li>
+          <li><a href="../../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
+          <li><a href="../../servicos/lifestyle/">Portal Lifestyle</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato e redes</h4>
+        <ul>
+          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
+          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a> · <a href="https://www.facebook.com/annemodelsmanagement">Facebook</a> · <a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
+          <li>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
-      <span><a href="https://www.annemodels.com.br/privacidade/">Política de privacidade</a> · <a href="https://www.annemodels.com.br/termos/">Termos de uso</a></span>
+      <span><a href="../../privacidade/">Política de privacidade</a> · <a href="../../termos/">Termos de uso</a></span>
     </div>
   </div>
 </footer>
-<a class="wa" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
-<script src="../../assets/site.js"></script>
+<a class="whats" href="https://wa.me/5531996589729" aria-label="WhatsApp da Anne Models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg></a>
+<script>
+document.documentElement.classList.add('js');
+requestAnimationFrame(function(){document.body.classList.add('pronto')});
+(function(){
+  var els=document.querySelectorAll('.revela');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('visivel')});return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contato · Anne Models Management</title>
 <meta name="description" content="Fale com a Anne Models Management: WhatsApp, e-mail, redes sociais e endereço.">
@@ -11,72 +11,346 @@
 <meta property="og:title" content="Contato · Anne Models Management">
 <meta property="og:description" content="Fale com a Anne Models Management: WhatsApp, e-mail, redes sociais e endereço.">
 <meta property="og:url" content="https://annemodels.com.br/contato/">
-<meta property="og:image" content="https://annemodels.com.br/img/anne-fundadora.jpg">
+<meta property="og:image" content="https://annemodels.com.br/img/contato-estudio.jpg">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../img/logo-an.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --branco:#ffffff; --off:#f7f5f1; --preto:#111110; --cinza:#5c5a56;
+  --linha:#e6e2da; --dourado:#a97c2f; --dourado-claro:#c9a45c;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--branco);color:var(--preto);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h1{font-size:clamp(2.7rem,7.5vw,5.6rem);letter-spacing:-.015em;margin-top:1.2rem}
+h2{font-size:clamp(2rem,5.2vw,3.6rem);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400}
+.lead{color:var(--cinza);font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border-radius:999px;padding:.95rem 1.9rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:1px solid var(--preto);transition:background .35s,color .35s,transform .35s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px)}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-preto:hover{background:var(--dourado);border-color:var(--dourado)}
+.btn-dourado{background:var(--dourado);border-color:var(--dourado);color:#fff}
+.btn-dourado:hover{background:var(--preto);border-color:var(--preto)}
+
+/* Cabeçalho branco sólido */
+header{position:sticky;top:0;z-index:50;background:var(--branco);border-bottom:1px solid var(--linha)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.logo img{width:42px;height:42px;object-fit:contain}
+.logo b{font-family:var(--serif);font-weight:600;letter-spacing:.18em;font-size:1rem;display:block;line-height:1.1}
+.logo span span{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cinza)}
+.menu{display:flex;gap:2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.menu a{position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--dourado);transition:width .35s}
+.menu a:hover::after,.menu a[aria-current="page"]::after{width:100%}
+.menu a[aria-current="page"]{font-weight:500}
+.nav .btn{padding:.7rem 1.4rem;white-space:nowrap}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:999px;width:44px;height:44px;cursor:pointer;place-items:center;flex-shrink:0}
+.menu-btn i{display:block;width:18px;height:1px;background:var(--preto);box-shadow:0 -6px 0 var(--preto),0 6px 0 var(--preto)}
+.drawer{display:none;border-top:1px solid var(--linha);background:var(--branco);padding:1.6rem 0 2rem}
+.drawer.aberto{display:block}
+.drawer-grade{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.drawer h4{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:.9rem;font-weight:500}
+.drawer a{display:block;padding:.32rem 0;color:var(--cinza)}
+.drawer a:hover{color:var(--preto)}
+@media(max-width:980px){.menu{display:none}.menu-btn{display:grid}.drawer-grade{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nav .btn{display:none}.drawer-grade{grid-template-columns:1fr}}
+
+/* Abertura editorial */
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 0}
+.crumb{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cinza)}
+.crumb a:hover{color:var(--dourado)}
+.hero-grade{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:end}
+.hero .lead{max-width:40ch;padding-bottom:.4rem}
+.hero-foto{margin-top:clamp(2rem,5vw,3.5rem);overflow:hidden}
+.hero-foto img{width:100%;height:min(72vh,700px);object-fit:cover;object-position:center;transform:scale(1.04);transition:transform 2.4s cubic-bezier(.19,1,.22,1)}
+body.pronto .hero-foto img{transform:scale(1)}
+@media(max-width:820px){.hero-grade{grid-template-columns:1fr}.hero .lead{max-width:52ch}.hero-foto img{height:54vh}}
+
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+
+/* Canais + formulário */
+.contato-grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.canais{list-style:none;border-top:1px solid var(--linha)}
+.canais li{padding:1.15rem 0;border-bottom:1px solid var(--linha)}
+.canais .rotulo{display:block;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--cinza);margin-bottom:.3rem}
+.canais a{font-family:var(--serif);font-size:clamp(1.25rem,2.6vw,1.5rem);line-height:1.3;overflow-wrap:anywhere;transition:color .3s}
+.canais a:hover{color:var(--dourado)}
+.endereco{margin-top:2.2rem}
+.endereco p{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.7rem);line-height:1.35;margin-top:.7rem}
+
+.formulario{background:var(--off);border:1px solid var(--linha);padding:clamp(1.8rem,4vw,3rem)}
+.formulario h2{font-size:clamp(1.7rem,3.4vw,2.2rem);margin-bottom:1.6rem}
+.campo{margin-bottom:1.1rem}
+.campo label{display:block;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza);font-weight:500;margin-bottom:.45rem}
+.campo input,.campo select,.campo textarea{width:100%;background:var(--branco);border:1px solid var(--linha);border-radius:0;padding:.85rem 1rem;font-family:var(--sans);font-size:1rem;font-weight:300;color:var(--preto);appearance:none}
+.campo textarea{min-height:8rem;resize:vertical}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--cinza) 50%),linear-gradient(135deg,var(--cinza) 50%,transparent 50%);background-position:calc(100% - 1.3rem) 50%,calc(100% - .95rem) 50%;background-size:.35rem .35rem;background-repeat:no-repeat}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:1px solid var(--dourado);outline-offset:0;border-color:var(--dourado)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.formulario .btn{width:100%}
+.formulario .status{color:var(--cinza);font-size:.92rem;margin:1rem 0}
+.formulario .btn[hidden]{display:none}
+@media(max-width:900px){.contato-grade{grid-template-columns:1fr}}
+@media(max-width:480px){.duas{grid-template-columns:1fr}}
+
+/* Rodapé */
+footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
+.rodape{display:grid;grid-template-columns:1.3fr .9fr .9fr .9fr 1.1fr;gap:2.5rem}
+.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
+.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
+.rodape a:hover{color:var(--preto)}
+.rodape address{font-style:normal;color:var(--cinza);margin-top:.8rem}
+.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
+.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
+.legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
+@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rodape{grid-template-columns:1fr}}
+
+/* WhatsApp na paleta */
+.whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
+.whats:hover{background:var(--dourado);transform:translateY(-3px)}
+.whats svg{width:26px;height:26px;fill:currentColor}
+
+/* Revelação discreta — página completa sem JS */
+.js .revela{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.19,1,.22,1)}
+.js .revela.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .revela{opacity:1;transform:none}
+  .hero-foto img{transform:none}
+}
+
+/* correção fotos 2026-12-07: enquadramento/resolução */
+.hero-foto img,.hero-fotos img{transform:none!important;aspect-ratio:21/9;height:auto!important;max-height:760px;object-position:center 28%}
+.fundadora img,.talento img,.retratos img,.curso img,.cartao img,.pick img{object-position:center top}
+img[src*="krystal.jpg"],img[src*="fashionmodels.jpg"],img[src*="lifestyle.jpg"]{object-fit:contain!important;background:#fff}
+img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
+@media(max-width:640px){.hero-foto img,.hero-fotos img{aspect-ratio:16/10;object-position:center 25%}}
+</style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="../index.html" aria-label="Anne Models Management, página inicial">
-      <img src="../img/logo-an.png" alt="" width="44" height="35">
-      <span><b>Anne Models</b><small>Management</small></span>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="../" aria-label="Anne Models Management, página inicial">
+      <img src="../img/logo-an.png" alt="">
+      <span><b>ANNE MODELS</b><span>Management</span></span>
     </a>
-    <nav class="nav" aria-label="Principal"><a href="../a-agencia/index.html">A agência</a><a href="../cursos/index.html">Cursos</a><a href="../servicos/index.html">Serviços</a><a href="../castings/index.html">Castings</a><a href="../fashion-trade/index.html">Fashion Trade</a><a href="../contato/index.html" aria-current=page>Contato</a></nav>
-    <a class="btn sm" href="../cadastro/index.html">Cadastre-se grátis</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
+    <nav class="menu" aria-label="Principal">
+      <a href="../a-agencia/">A agência</a>
+      <a href="../cursos/">Cursos</a>
+      <a href="../servicos/">Serviços</a>
+      <a href="../castings/">Castings</a>
+      <a href="../fashion-trade/">Fashion Trade</a>
+      <a href="./" aria-current="page">Contato</a>
+    </nav>
+    <a class="btn btn-preto" href="../cadastro/">Cadastre-se grátis</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
   </div>
-  <div class="drawer" id="drawer"><div class="wrap"><div><h4>Agência</h4><a href="../a-agencia/index.html">A agência</a><a href="../staff/index.html">Staff e filiados</a><a href="../castings/index.html">Castings & Booking</a><a href="../fashion-trade/index.html">Fashion Trade</a><a href="../trofeu-top-model/index.html">Troféu Top Model</a><a href="../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../cursos/index.html">Todos os cursos</a><a href="../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../servicos/index.html">Serviços e preços</a><a href="../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../servicos/lifestyle/index.html">Portal Lifestyle</a></div><div><h4>Comece aqui</h4><a href="../cadastro/index.html">Cadastro gratuito</a><a href="../contato/index.html">Contato</a></div></div></div>
-</header>
-<main>
-
-<section class="phead"><div class="wrap"><div class="grid">
-<div><p class="crumb"><a href="../index.html">Início</a> / Contato</p><h1 class="display">Fale com <span class="it">a agência</span></h1></div>
-<div><p class="lead">Escolha o canal ou escreva sua mensagem ao lado: o WhatsApp abre com o texto pronto.</p></div></div></div></section>
-<section style="padding-bottom:clamp(40px,6vw,72px)"><div class="wrap"><figure class="ph wide" style="margin:0"><img src="../img/contato-estudio.jpg" alt="Recepção de agência de modelos com sofá branco, mesa de mármore e fotos de moda emolduradas na parede" width="1800" height="788" loading="lazy"></figure></div></section>
-<section style="padding-bottom:clamp(56px,8vw,120px)"><div class="wrap g2" style="align-items:start">
-  <div><ul class="rows"><li><span><span class="muted small">WhatsApp · Anne Models</span><br><a href="https://wa.me/5531996589729" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">(31) 99658-9729</a></span></li><li><span><span class="muted small">WhatsApp · canal Lifestyle</span><br><a href="https://wa.me/5531973023077" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">(31) 97302-3077</a></span></li><li><span><span class="muted small">Assessoria Anne Mac Pherson</span><br><a href="https://wa.me/5535999516720" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">(35) 99951-6720</a></span></li><li><span><span class="muted small">E-mail</span><br><a href="mailto:annemodelsmanagement@gmail.com" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">annemodelsmanagement@gmail.com</a></span></li><li><span><span class="muted small">Instagram</span><br><a href="https://www.instagram.com/annemodelsmanagement/" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">@annemodelsmanagement</a></span></li><li><span><span class="muted small">Facebook</span><br><a href="https://www.facebook.com/annemodelsmanagement" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">Anne Models Management</a></span></li><li><span><span class="muted small">YouTube · Lifestyle com Anne Mac Pherson</span><br><a href="https://www.youtube.com/@annemodelsmanagement" style="font:400 22px/1.3 var(--serif);text-decoration:none;overflow-wrap:anywhere">@annemodelsmanagement</a></span></li></ul>
-    <div style="margin-top:32px"><p class="kicker">Endereço</p><p style="font:400 24px/1.35 var(--serif)">Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</p></div></div>
-  <form class="box ink" id="contato-form" novalidate>
-    <h2 class="h3" style="margin-bottom:8px">Envie sua mensagem</h2>
-    <div class="field"><label for="c-nome">Nome ou nome artístico</label><input id="c-nome" name="nome" autocomplete="name" required></div>
-    <div class="two"><div class="field"><label for="c-idade">Idade</label><input id="c-idade" name="idade" inputmode="numeric"></div>
-    <div class="field"><label for="c-cidade">Cidade e estado</label><input id="c-cidade" name="cidade" autocomplete="address-level2"></div></div>
-    <div class="field"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
-    <div class="field"><label for="c-assunto">Assunto</label><select id="c-assunto" name="assunto"><option>Quero ser modelo</option><option>Cursos</option><option>Serviços e preços</option><option>Fashion Trade</option><option>Contratar talentos</option><option>Outro assunto</option></select></div>
-    <div class="field"><label for="c-msg">Mensagem</label><textarea id="c-msg" name="msg"></textarea></div>
-    <button class="btn" type="submit">Preparar mensagem</button>
-    <p class="muted small" id="contato-status" aria-live="polite">O WhatsApp abre com a mensagem pronta.</p>
-    <a class="btn gold" id="contato-go" href="#" hidden>Abrir o WhatsApp</a>
-  </form>
-</div></section>
-
-</main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-word">Anne Models<small>Management · national · international · since 1995</small></div>
-    <div class="foot-cols">
-      <div><h4>Agência</h4><a href="../a-agencia/index.html">A agência</a><a href="../staff/index.html">Staff e filiados</a><a href="../castings/index.html">Castings & Booking</a><a href="../fashion-trade/index.html">Fashion Trade</a><a href="../trofeu-top-model/index.html">Troféu Top Model</a><a href="../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../cursos/index.html">Todos os cursos</a><a href="../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../servicos/index.html">Serviços e preços</a><a href="../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../servicos/lifestyle/index.html">Portal Lifestyle</a></div>
-      <div><h4>Contato e redes</h4>
-        <a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a>
-        <a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a>
-        <a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a>
-        <a href="https://www.facebook.com/annemodelsmanagement">Facebook</a>
-        <a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a>
-        <address style="margin-top:14px">Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+  <div class="drawer" id="drawer">
+    <div class="wrap drawer-grade">
+      <div>
+        <h4>Agência</h4>
+        <a href="../a-agencia/">A agência</a>
+        <a href="../staff/">Staff e filiados</a>
+        <a href="../castings/">Castings &amp; Booking</a>
+        <a href="../fashion-trade/">Fashion Trade</a>
+        <a href="../trofeu-top-model/">Troféu Top Model</a>
+        <a href="../trade-sales/">Trade Sales</a>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <a href="../cursos/">Todos os cursos</a>
+        <a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a>
+        <a href="../cursos/integracao-profissional/">Integração Profissional</a>
+        <a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a>
+        <a href="../area-do-aluno/">Área do aluno</a>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <a href="../servicos/">Serviços e preços</a>
+        <a href="../servicos/revista-krystal/">Revista Krystal</a>
+        <a href="../servicos/revista-fashion-models/">Revista Fashion Models</a>
+        <a href="../servicos/lifestyle/">Portal Lifestyle</a>
+      </div>
+      <div>
+        <h4>Comece aqui</h4>
+        <a href="../cadastro/">Cadastro gratuito</a>
+        <a href="./">Contato</a>
       </div>
     </div>
-    <div class="foot-legal">
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="hero-grade">
+      <div>
+        <p class="crumb"><a href="../">Início</a> / Contato</p>
+        <h1>Fale com <em>a agência</em></h1>
+      </div>
+      <div>
+        <p class="lead">Escolha o canal ou escreva sua mensagem ao lado: o WhatsApp abre com o texto pronto.</p>
+      </div>
+    </div>
+    <figure class="hero-foto">
+      <img src="../img/contato-estudio.jpg" alt="Recepção de agência de modelos com sofá branco, mesa de mármore e fotos de moda emolduradas na parede" width="1800" height="788">
+    </figure>
+  </div>
+
+  <section>
+    <div class="wrap contato-grade">
+      <div class="revela">
+        <ul class="canais">
+          <li><span class="rotulo">WhatsApp · Anne Models</span><a href="https://wa.me/5531996589729">(31) 99658-9729</a></li>
+          <li><span class="rotulo">WhatsApp · canal Lifestyle</span><a href="https://wa.me/5531973023077">(31) 97302-3077</a></li>
+          <li><span class="rotulo">Assessoria Anne Mac Pherson</span><a href="https://wa.me/5535999516720">(35) 99951-6720</a></li>
+          <li><span class="rotulo">E-mail</span><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
+          <li><span class="rotulo">Instagram</span><a href="https://www.instagram.com/annemodelsmanagement/">@annemodelsmanagement</a></li>
+          <li><span class="rotulo">Facebook</span><a href="https://www.facebook.com/annemodelsmanagement">Anne Models Management</a></li>
+          <li><span class="rotulo">YouTube · Lifestyle com Anne Mac Pherson</span><a href="https://www.youtube.com/@annemodelsmanagement">@annemodelsmanagement</a></li>
+        </ul>
+        <div class="endereco">
+          <p class="kicker">Endereço</p>
+          <p>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</p>
+        </div>
+      </div>
+
+      <form class="formulario revela" id="contato-form" novalidate>
+        <h2>Envie sua <em>mensagem</em></h2>
+        <div class="campo"><label for="c-nome">Nome ou nome artístico</label><input id="c-nome" name="nome" autocomplete="name" required></div>
+        <div class="duas">
+          <div class="campo"><label for="c-idade">Idade</label><input id="c-idade" name="idade" inputmode="numeric"></div>
+          <div class="campo"><label for="c-cidade">Cidade e estado</label><input id="c-cidade" name="cidade" autocomplete="address-level2"></div>
+        </div>
+        <div class="campo"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+        <div class="campo"><label for="c-assunto">Assunto</label><select id="c-assunto" name="assunto"><option>Quero ser modelo</option><option>Cursos</option><option>Serviços e preços</option><option>Fashion Trade</option><option>Contratar talentos</option><option>Outro assunto</option></select></div>
+        <div class="campo"><label for="c-msg">Mensagem</label><textarea id="c-msg" name="msg"></textarea></div>
+        <button class="btn btn-preto" type="submit">Preparar mensagem</button>
+        <p class="status" id="contato-status" aria-live="polite">O WhatsApp abre com a mensagem pronta.</p>
+        <a class="btn btn-dourado" id="contato-go" href="#" hidden>Abrir o WhatsApp</a>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <p class="marca">Anne Models<br>Management</p>
+        <p class="lema">Management · national · international · since 1995</p>
+      </div>
+      <div>
+        <h4>Agência</h4>
+        <ul>
+          <li><a href="../a-agencia/">A agência</a></li>
+          <li><a href="../staff/">Staff e filiados</a></li>
+          <li><a href="../castings/">Castings &amp; Booking</a></li>
+          <li><a href="../fashion-trade/">Fashion Trade</a></li>
+          <li><a href="../trofeu-top-model/">Troféu Top Model</a></li>
+          <li><a href="../trade-sales/">Trade Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <ul>
+          <li><a href="../cursos/">Todos os cursos</a></li>
+          <li><a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
+          <li><a href="../cursos/integracao-profissional/">Integração Profissional</a></li>
+          <li><a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
+          <li><a href="../area-do-aluno/">Área do aluno</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <ul>
+          <li><a href="../servicos/">Serviços e preços</a></li>
+          <li><a href="../servicos/revista-krystal/">Revista Krystal</a></li>
+          <li><a href="../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
+          <li><a href="../servicos/lifestyle/">Portal Lifestyle</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato e redes</h4>
+        <ul>
+          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
+          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/annemodelsmanagement">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
+        </ul>
+        <address>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+      </div>
+    </div>
+    <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
-      <span><a href="https://www.annemodels.com.br/privacidade/">Política de privacidade</a> · <a href="https://www.annemodels.com.br/termos/">Termos de uso</a></span>
+      <span><a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
     </div>
   </div>
 </footer>
-<a class="wa" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
-<script src="../assets/site.js"></script>
+
+<a class="whats" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+</a>
+
+<script>
+document.documentElement.classList.add('js');
+requestAnimationFrame(function(){document.body.classList.add('pronto')});
+(function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
+  if(btn&&drawer){btn.addEventListener('click',function(){
+    var aberto=drawer.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.setAttribute('aria-label',aberto?'Fechar menu':'Abrir menu');
+  });}
+  var els=document.querySelectorAll('.revela');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('visivel')});return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+/* Contato -> WhatsApp (mesma lógica do site atual) */
+(function(){
+  var form=document.getElementById('contato-form');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(form);
+    var lines=[
+      'Olá! Vim pelo site da Anne Models.',
+      'Nome: '+(d.get('nome')||''),
+      d.get('idade')?'Idade: '+d.get('idade'):'',
+      d.get('cidade')?'Cidade: '+d.get('cidade'):'',
+      d.get('email')?'E-mail: '+d.get('email'):'',
+      'Assunto: '+d.get('assunto'),
+      '',
+      d.get('msg')||''
+    ].filter(function(l,i){return l!==''||i===6});
+    var a=document.getElementById('contato-go');
+    a.href='https://wa.me/5531996589729?text='+encodeURIComponent(lines.join('\n'));
+    a.hidden=false;
+    document.getElementById('contato-status').textContent='Mensagem pronta. Toque no botão para abrir o WhatsApp.';
+    a.focus();
+  });
+})();
+</script>
 </body>
 </html>

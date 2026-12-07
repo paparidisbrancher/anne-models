@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fashion Trade · Anne Models Management</title>
 <meta name="description" content="Fim de semana de formação e desfile com premiação, troféus e atrações artísticas, em São Paulo e Salvador.">
@@ -16,87 +16,421 @@
 <link rel="icon" href="../img/logo-an.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --branco:#ffffff; --off:#f7f5f1; --preto:#111110; --cinza:#5c5a56;
+  --linha:#e6e2da; --dourado:#a97c2f; --dourado-claro:#c9a45c;
+  --serif:"Playfair Display",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--branco);color:var(--preto);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h1{font-size:clamp(2.9rem,8vw,6.2rem);letter-spacing:-.015em;margin-top:1.2rem}
+h2{font-size:clamp(2rem,5.2vw,3.6rem);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400}
+.lead{color:var(--cinza);font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.95rem 1.9rem;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:1px solid var(--preto);transition:background .35s,color .35s,transform .35s}
+.btn:hover{transform:translateY(-2px)}
+.btn-preto{background:var(--preto);color:#fff}
+.btn-preto:hover{background:var(--dourado);border-color:var(--dourado)}
+.btn-linha{background:transparent;color:var(--preto)}
+.btn-linha:hover{background:var(--preto);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.link-seta{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--dourado);padding-bottom:.25rem}
+.link-seta:hover{color:var(--dourado)}
+
+/* Cabeçalho branco sólido */
+header{position:sticky;top:0;z-index:50;background:var(--branco);border-bottom:1px solid var(--linha)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.logo img{width:42px;height:42px;object-fit:contain}
+.logo b{font-family:var(--serif);font-weight:600;letter-spacing:.18em;font-size:1rem;display:block;line-height:1.1}
+.logo span span{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cinza)}
+.menu{display:flex;gap:2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.menu a{position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--dourado);transition:width .35s}
+.menu a:hover::after,.menu a[aria-current="page"]::after{width:100%}
+.menu a[aria-current="page"]{font-weight:500}
+.nav .btn{padding:.7rem 1.4rem;white-space:nowrap}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:999px;width:44px;height:44px;cursor:pointer;place-items:center;flex-shrink:0}
+.menu-btn i{display:block;width:18px;height:1px;background:var(--preto);box-shadow:0 -6px 0 var(--preto),0 6px 0 var(--preto)}
+.drawer{display:none;border-top:1px solid var(--linha);background:var(--branco);padding:1.6rem 0 2rem}
+.drawer.aberto{display:block}
+.drawer-grade{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.drawer h4{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:.9rem;font-weight:500}
+.drawer a{display:block;padding:.32rem 0;color:var(--cinza)}
+.drawer a:hover{color:var(--preto)}
+@media(max-width:980px){.menu{display:none}.menu-btn{display:grid}.drawer-grade{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nav .btn{display:none}.drawer-grade{grid-template-columns:1fr}}
+
+/* Abertura editorial */
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 0}
+.crumb{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cinza)}
+.crumb a:hover{color:var(--dourado)}
+.hero-grade{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:end}
+.hero .lead{max-width:40ch}
+.pilulas{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.pilula{border:1px solid var(--linha);border-radius:999px;padding:.45rem 1.1rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.hero-fotos{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.hero-fotos figure{overflow:hidden}
+.hero-fotos img{width:100%;height:min(72vh,700px);object-fit:cover;object-position:center;transform:scale(1.04);transition:transform 2.4s cubic-bezier(.19,1,.22,1)}
+body.pronto .hero-fotos img{transform:scale(1)}
+@media(max-width:820px){.hero-grade{grid-template-columns:1fr}.hero .lead{max-width:52ch}.hero-fotos{grid-template-columns:1fr}.hero-fotos img{height:54vh}}
+
+/* Letreiro discreto */
+.letreiro{overflow:hidden;padding:1.1rem 0;border-bottom:1px solid var(--linha);white-space:nowrap;margin-top:clamp(2.5rem,6vw,4.5rem)}
+.letreiro div{display:inline-block;animation:desliza 36s linear infinite;font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--cinza)}
+.letreiro i{color:var(--dourado);font-style:normal;margin:0 1.2rem}
+@keyframes desliza{to{transform:translateX(-50%)}}
+
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.bloco-off{background:var(--off)}
+.regra{border-top:1px solid var(--linha)}
+.cabeca{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:end;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.cabeca p{color:var(--cinza);max-width:44ch}
+@media(max-width:820px){.cabeca{grid-template-columns:1fr}}
+
+/* Próximas edições + programação */
+.edicoes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,5rem);align-items:start}
+.fatos{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--linha);margin-top:2.2rem}
+.fato{padding:1.6rem 1.4rem 1.6rem 0;border-bottom:1px solid var(--linha)}
+.fato+.fato{border-left:1px solid var(--linha);padding-left:1.4rem}
+.fato small{display:block;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);font-weight:500;margin-bottom:.4rem}
+.fato b{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1}
+.nota{color:var(--cinza);font-size:.96rem;margin-top:1.4rem;max-width:46ch}
+.edicoes h3{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:1.6rem}
+.programa{list-style:none;border-top:1px solid var(--linha)}
+.programa li{display:grid;grid-template-columns:11rem 1fr;gap:1.4rem;padding:1.15rem 0;border-bottom:1px solid var(--linha)}
+.programa time{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dourado);font-weight:500;padding-top:.35rem}
+.programa b{font-family:var(--serif);font-weight:500;font-size:1.25rem;display:block;line-height:1.2}
+.programa span{color:var(--cinza)}
+@media(max-width:900px){.edicoes{grid-template-columns:1fr}}
+@media(max-width:560px){.programa li{grid-template-columns:1fr;gap:.3rem}}
+
+/* Destaques */
+.destaques{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.destaque{background:var(--branco);border:1px solid var(--linha);padding:clamp(1.6rem,3.5vw,2.4rem);display:flex;flex-direction:column}
+.destaque h3{font-size:1.55rem;margin-bottom:.6rem}
+.destaque p{color:var(--cinza)}
+.destaque .link-seta{align-self:flex-start;margin-top:auto;padding-top:1.2rem}
+a.destaque{transition:border-color .35s,transform .35s}
+a.destaque:hover{border-color:var(--dourado);transform:translateY(-3px)}
+@media(max-width:900px){.destaques{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.destaques{grid-template-columns:1fr}}
+
+/* Como participar */
+.participar{list-style:none;border-top:1px solid var(--linha)}
+.participar li{display:flex;justify-content:space-between;align-items:center;gap:1.6rem;padding:1.5rem 0;border-bottom:1px solid var(--linha)}
+.participar h3{font-size:1.45rem;margin-bottom:.3rem}
+.participar p{color:var(--cinza);max-width:52ch}
+.participar .valor{display:flex;align-items:center;gap:1.6rem;flex-shrink:0}
+.participar .valor b{font-family:var(--serif);font-weight:500;font-size:1.6rem;white-space:nowrap}
+.participar .btn{padding:.7rem 1.5rem}
+@media(max-width:640px){.participar li{flex-direction:column;align-items:flex-start;gap:1rem}}
+
+/* Rodapé */
+footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
+.rodape{display:grid;grid-template-columns:1.3fr .9fr .9fr .9fr 1.1fr;gap:2.5rem}
+.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
+.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
+.rodape a:hover{color:var(--preto)}
+.rodape address{font-style:normal;color:var(--cinza);margin-top:.8rem}
+.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
+.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
+.legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
+@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rodape{grid-template-columns:1fr}}
+
+/* WhatsApp na paleta */
+.whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
+.whats:hover{background:var(--dourado);transform:translateY(-3px)}
+.whats svg{width:26px;height:26px;fill:currentColor}
+
+/* Revelação discreta — página completa sem JS */
+.js .revela{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.19,1,.22,1)}
+.js .revela.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .revela{opacity:1;transform:none}
+  .hero-fotos img{transform:none}
+}
+
+/* correção fotos 2026-12-07: enquadramento/resolução */
+.hero-foto img,.hero-fotos img{transform:none!important;aspect-ratio:21/9;height:auto!important;max-height:760px;object-position:center 28%}
+.fundadora img,.talento img,.retratos img,.curso img,.cartao img,.pick img{object-position:center top}
+img[src*="krystal.jpg"],img[src*="fashionmodels.jpg"],img[src*="lifestyle.jpg"]{object-fit:contain!important;background:#fff}
+img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
+@media(max-width:640px){.hero-foto img,.hero-fotos img{aspect-ratio:16/10;object-position:center 25%}}
+</style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="../index.html" aria-label="Anne Models Management, página inicial">
-      <img src="../img/logo-an.png" alt="" width="44" height="35">
-      <span><b>Anne Models</b><small>Management</small></span>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="../" aria-label="Anne Models Management, página inicial">
+      <img src="../img/logo-an.png" alt="">
+      <span><b>ANNE MODELS</b><span>Management</span></span>
     </a>
-    <nav class="nav" aria-label="Principal"><a href="../a-agencia/index.html">A agência</a><a href="../cursos/index.html">Cursos</a><a href="../servicos/index.html">Serviços</a><a href="../castings/index.html">Castings</a><a href="../fashion-trade/index.html" aria-current=page>Fashion Trade</a><a href="../contato/index.html">Contato</a></nav>
-    <a class="btn sm" href="../cadastro/index.html">Cadastre-se grátis</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
+    <nav class="menu" aria-label="Principal">
+      <a href="../a-agencia/">A agência</a>
+      <a href="../cursos/">Cursos</a>
+      <a href="../servicos/">Serviços</a>
+      <a href="../castings/">Castings</a>
+      <a href="./" aria-current="page">Fashion Trade</a>
+      <a href="../contato/">Contato</a>
+    </nav>
+    <a class="btn btn-preto" href="../cadastro/">Cadastre-se grátis</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
   </div>
-  <div class="drawer" id="drawer"><div class="wrap"><div><h4>Agência</h4><a href="../a-agencia/index.html">A agência</a><a href="../staff/index.html">Staff e filiados</a><a href="../castings/index.html">Castings & Booking</a><a href="../fashion-trade/index.html">Fashion Trade</a><a href="../trofeu-top-model/index.html">Troféu Top Model</a><a href="../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../cursos/index.html">Todos os cursos</a><a href="../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../servicos/index.html">Serviços e preços</a><a href="../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../servicos/lifestyle/index.html">Portal Lifestyle</a></div><div><h4>Comece aqui</h4><a href="../cadastro/index.html">Cadastro gratuito</a><a href="../contato/index.html">Contato</a></div></div></div>
-</header>
-<main>
-
-<section class="hero"><div class="wrap">
-  <div class="hero-top">
-    <div><p class="crumb"><a href="../index.html">Início</a> / Evento anual · sexta a domingo</p><h1 class="display">Fashion <span class="it">Trade</span></h1></div>
-    <div><p class="lead">Um fim de semana de formação e desfile, com premiação, troféus e atrações artísticas. É também o encerramento do Método Anne Mac Pherson.</p>
-    <div style="display:flex;gap:8px;margin-top:18px"><span class="pill">São Paulo</span><span class="pill">Salvador</span></div></div>
-  </div>
-  <div class="g2" style="gap:clamp(16px,2vw,24px);align-items:stretch">
-    <figure class="ph p45" style="margin:0"><img src="../img/ft1.jpg" alt="Desfile na passarela"></figure>
-    <figure class="ph p45" style="margin:0"><img src="../img/ft2.jpg" alt="Modelo com vestido dourado na passarela"></figure>
-  </div>
-</div></section>
-<div style="margin-top:clamp(40px,5vw,72px)"><div class="marquee" aria-label="Luxo no Lixo · Top Model of the Year · ABC do Amanhã · Sósias do Brasil · Mulher Total 40+ · Leilão de looks"><div aria-hidden="true"><span>Luxo no Lixo</span><span aria-hidden="true">·</span><span>Top Model of the Year</span><span aria-hidden="true">·</span><span>ABC do Amanhã</span><span aria-hidden="true">·</span><span>Sósias do Brasil</span><span aria-hidden="true">·</span><span>Mulher Total 40+</span><span aria-hidden="true">·</span><span>Leilão de looks</span><span aria-hidden="true">·</span><span>Luxo no Lixo</span><span aria-hidden="true">·</span><span>Top Model of the Year</span><span aria-hidden="true">·</span><span>ABC do Amanhã</span><span aria-hidden="true">·</span><span>Sósias do Brasil</span><span aria-hidden="true">·</span><span>Mulher Total 40+</span><span aria-hidden="true">·</span><span>Leilão de looks</span><span aria-hidden="true">·</span></div></div></div>
-<section class="band"><div class="wrap g2" style="align-items:start">
-  <div><h2 class="h2">Próximas <span class="it">edições</span></h2>
-    <div class="facts" style="margin-top:28px;grid-template-columns:repeat(2,minmax(0,1fr))"><div><small>São Paulo</small><b>Outubro</b></div><div><small>Salvador</small><b>Novembro</b></div></div>
-    <p class="muted small" style="margin-top:18px">Dia, local e programação completa são enviados a quem concluir o curso online. Hotel, alimentação e transporte não estão incluídos.</p>
-    <div class="btns"><a class="btn" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20ser%20avisado%20da%20data%20do%20pr%C3%B3ximo%20Fashion%20Trade.">Avise-me da data</a></div></div>
-  <div><h2 class="h3" style="margin-bottom:18px">Três dias, um desfile</h2><ol class="tl">
-    <li><time>Sexta, 19h às 22h</time><span><b>Abertura</b><span class="muted">Entrega das camisetas da agência, coquetel de integração, palestra e abertura oficial.</span></span></li>
-    <li><time>Sábado, 8h às 14h</time><span><b>Material profissional</b><span class="muted">Books, composites e vídeos de comerciais de TV.</span></span></li>
-    <li><time>Sábado, 15h às 21h</time><span><b>Treinamento</b><span class="muted">Passarela e coreografias.</span></span></li>
-    <li><time>Domingo, manhã</time><span><b>Produção</b><span class="muted">Cabelo, maquiagem e camarim.</span></span></li>
-    <li><time>Domingo, a partir das 14h</time><span><b>O desfile</b><span class="muted">Desfiles, categorias de avaliação, premiação, troféus e leilão de looks.</span></span></li>
-  </ol></div>
-</div></section>
-<section class="band rule"><div class="wrap">
-  <div class="head"><h2 class="h2">Destaques <span class="it">do evento</span></h2></div>
-  <div class="g3">
-    <div class="box"><h3 class="h3">Luxo no Lixo</h3><p class="muted">Desfile com looks feitos de materiais reciclados.</p></div>
-    <div class="box"><h3 class="h3">Desfile oficial da agência</h3><p class="muted">Jeans e escarpim.</p></div>
-    <div class="box"><h3 class="h3">Categorias de premiação</h3><p class="muted">ABC do Amanhã, Sósias do Brasil e Mulher Total 40+.</p></div>
-    <a class="box card" href="../trofeu-top-model/index.html"><h3 class="h3">Troféu Top Model of the Year</h3><p>Para a modelo e o modelo que mais trabalharam no ano.</p><span class="link more" style="align-self:flex-start">Conhecer o troféu</span></a>
-    <div class="box"><h3 class="h3">Leilão de looks</h3><p class="muted">Ao vivo, no palco.</p></div>
-    <div class="box"><h3 class="h3">Atrações nos intervalos</h3><p class="muted">Espaço para cantores, dançarinos e artistas.</p></div>
-  </div>
-</div></section>
-<section class="band rule"><div class="wrap">
-  <div class="head"><h2 class="h2">Escolha como <span class="it">participar</span></h2><p>Cada opção abre o WhatsApp com uma mensagem pronta.</p></div>
-  <ul class="price"><li data-c="x"><div><h3>Modelos e participantes</h3><p>Desfile, book, composite, vídeo e certificado.</p></div><div class="val"><b>R$ 1.500</b><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Modelos%20e%20participantes.">Quero este</a></div></li><li data-c="x"><div><h3>Atrações artísticas</h3><p>Cantores, dançarinos e performances nos intervalos.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Atra%C3%A7%C3%B5es%20art%C3%ADsticas.">Quero este</a></div></li><li data-c="x"><div><h3>Imprensa</h3><p>Jornalistas, influenciadores e youtubers para cobertura e transmissão ao vivo.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Imprensa.">Quero este</a></div></li><li data-c="x"><div><h3>Patrocinadores</h3><p>Cotas Master, Ouro, Prata e Bronze.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Patrocinadores.">Quero este</a></div></li><li data-c="x"><div><h3>Apoiadores</h3><p>Prestadores de serviço que trocam serviços por divulgação.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Apoiadores.">Quero este</a></div></li><li data-c="x"><div><h3>Convidados especiais</h3><p>Autoridades e celebridades convidadas.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Convidados%20especiais.">Quero este</a></div></li><li data-c="x"><div><h3>Público</h3><p>Convites limitados para assistir aos desfiles.</p></div><div class="val"><a class="btn line sm" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20P%C3%BAblico.">Quero este</a></div></li></ul>
-</div></section>
-
-</main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-word">Anne Models<small>Management · national · international · since 1995</small></div>
-    <div class="foot-cols">
-      <div><h4>Agência</h4><a href="../a-agencia/index.html">A agência</a><a href="../staff/index.html">Staff e filiados</a><a href="../castings/index.html">Castings & Booking</a><a href="../fashion-trade/index.html">Fashion Trade</a><a href="../trofeu-top-model/index.html">Troféu Top Model</a><a href="../trade-sales/index.html">Trade Sales</a></div><div><h4>Formação</h4><a href="../cursos/index.html">Todos os cursos</a><a href="../cursos/metodo-anne-mac-pherson/index.html">Método Anne Mac Pherson</a><a href="../cursos/integracao-profissional/index.html">Integração Profissional</a><a href="../cursos/recepcionistas-de-eventos/index.html">Recepcionistas de eventos</a><a href="../area-do-aluno/index.html">Área do aluno</a></div><div><h4>Serviços e mídia</h4><a href="../servicos/index.html">Serviços e preços</a><a href="../servicos/revista-krystal/index.html">Revista Krystal</a><a href="../servicos/revista-fashion-models/index.html">Revista Fashion Models</a><a href="../servicos/lifestyle/index.html">Portal Lifestyle</a></div>
-      <div><h4>Contato e redes</h4>
-        <a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a>
-        <a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a>
-        <a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a>
-        <a href="https://www.facebook.com/annemodelsmanagement">Facebook</a>
-        <a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a>
-        <address style="margin-top:14px">Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+  <div class="drawer" id="drawer">
+    <div class="wrap drawer-grade">
+      <div>
+        <h4>Agência</h4>
+        <a href="../a-agencia/">A agência</a>
+        <a href="../staff/">Staff e filiados</a>
+        <a href="../castings/">Castings &amp; Booking</a>
+        <a href="./">Fashion Trade</a>
+        <a href="../trofeu-top-model/">Troféu Top Model</a>
+        <a href="../trade-sales/">Trade Sales</a>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <a href="../cursos/">Todos os cursos</a>
+        <a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a>
+        <a href="../cursos/integracao-profissional/">Integração Profissional</a>
+        <a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a>
+        <a href="../area-do-aluno/">Área do aluno</a>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <a href="../servicos/">Serviços e preços</a>
+        <a href="../servicos/revista-krystal/">Revista Krystal</a>
+        <a href="../servicos/revista-fashion-models/">Revista Fashion Models</a>
+        <a href="../servicos/lifestyle/">Portal Lifestyle</a>
+      </div>
+      <div>
+        <h4>Comece aqui</h4>
+        <a href="../cadastro/">Cadastro gratuito</a>
+        <a href="../contato/">Contato</a>
       </div>
     </div>
-    <div class="foot-legal">
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="hero-grade">
+      <div>
+        <p class="crumb"><a href="../">Início</a> / Evento anual · sexta a domingo</p>
+        <h1>Fashion <em>Trade</em></h1>
+      </div>
+      <div>
+        <p class="lead">Um fim de semana de formação e desfile, com premiação, troféus e atrações artísticas. É também o encerramento do Método Anne Mac Pherson.</p>
+        <div class="pilulas">
+          <span class="pilula">São Paulo</span>
+          <span class="pilula">Salvador</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-fotos">
+      <figure><img src="../img/ft1.jpg" alt="Desfile na passarela"></figure>
+      <figure><img src="../img/passarela-dourada.jpg" alt="Modelo com vestido dourado na passarela"></figure>
+    </div>
+  </div>
+
+  <div class="letreiro" aria-label="Luxo no Lixo · Top Model of the Year · ABC do Amanhã · Sósias do Brasil · Mulher Total 40+ · Leilão de looks"><div aria-hidden="true">
+    Luxo no Lixo<i>·</i>Top Model of the Year<i>·</i>ABC do Amanhã<i>·</i>Sósias do Brasil<i>·</i>Mulher Total 40+<i>·</i>Leilão de looks<i>·</i>Luxo no Lixo<i>·</i>Top Model of the Year<i>·</i>ABC do Amanhã<i>·</i>Sósias do Brasil<i>·</i>Mulher Total 40+<i>·</i>Leilão de looks<i>·</i>
+  </div></div>
+
+  <section>
+    <div class="wrap edicoes">
+      <div class="revela">
+        <h2>Próximas <em>edições</em></h2>
+        <div class="fatos">
+          <div class="fato"><small>São Paulo</small><b>Outubro</b></div>
+          <div class="fato"><small>Salvador</small><b>Novembro</b></div>
+        </div>
+        <p class="nota">Dia, local e programação completa são enviados a quem concluir o curso online. Hotel, alimentação e transporte não estão incluídos.</p>
+        <div class="btns">
+          <a class="btn btn-preto" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20ser%20avisado%20da%20data%20do%20pr%C3%B3ximo%20Fashion%20Trade.">Avise-me da data</a>
+        </div>
+      </div>
+      <div class="revela">
+        <h3>Três dias, um desfile</h3>
+        <ol class="programa">
+          <li><time>Sexta, 19h às 22h</time><div><b>Abertura</b><span>Entrega das camisetas da agência, coquetel de integração, palestra e abertura oficial.</span></div></li>
+          <li><time>Sábado, 8h às 14h</time><div><b>Material profissional</b><span>Books, composites e vídeos de comerciais de TV.</span></div></li>
+          <li><time>Sábado, 15h às 21h</time><div><b>Treinamento</b><span>Passarela e coreografias.</span></div></li>
+          <li><time>Domingo, manhã</time><div><b>Produção</b><span>Cabelo, maquiagem e camarim.</span></div></li>
+          <li><time>Domingo, a partir das 14h</time><div><b>O desfile</b><span>Desfiles, categorias de avaliação, premiação, troféus e leilão de looks.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco-off">
+    <div class="wrap">
+      <div class="cabeca revela">
+        <h2>Destaques <em>do evento</em></h2>
+      </div>
+      <div class="destaques">
+        <article class="destaque revela">
+          <h3>Luxo no Lixo</h3>
+          <p>Desfile com looks feitos de materiais reciclados.</p>
+        </article>
+        <article class="destaque revela">
+          <h3>Desfile oficial da agência</h3>
+          <p>Jeans e escarpim.</p>
+        </article>
+        <article class="destaque revela">
+          <h3>Categorias de premiação</h3>
+          <p>ABC do Amanhã, Sósias do Brasil e Mulher Total 40+.</p>
+        </article>
+        <a class="destaque revela" href="../trofeu-top-model/">
+          <h3>Troféu Top Model of the Year</h3>
+          <p>Para a modelo e o modelo que mais trabalharam no ano.</p>
+          <span class="link-seta">Conhecer o troféu</span>
+        </a>
+        <article class="destaque revela">
+          <h3>Leilão de looks</h3>
+          <p>Ao vivo, no palco.</p>
+        </article>
+        <article class="destaque revela">
+          <h3>Atrações nos intervalos</h3>
+          <p>Espaço para cantores, dançarinos e artistas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cabeca revela">
+        <h2>Escolha como <em>participar</em></h2>
+        <p>Cada opção abre o WhatsApp com uma mensagem pronta.</p>
+      </div>
+      <ul class="participar">
+        <li class="revela">
+          <div><h3>Modelos e participantes</h3><p>Desfile, book, composite, vídeo e certificado.</p></div>
+          <div class="valor"><b>R$ 1.500</b><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Modelos%20e%20participantes.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Atrações artísticas</h3><p>Cantores, dançarinos e performances nos intervalos.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Atra%C3%A7%C3%B5es%20art%C3%ADsticas.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Imprensa</h3><p>Jornalistas, influenciadores e youtubers para cobertura e transmissão ao vivo.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Imprensa.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Patrocinadores</h3><p>Cotas Master, Ouro, Prata e Bronze.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Patrocinadores.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Apoiadores</h3><p>Prestadores de serviço que trocam serviços por divulgação.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Apoiadores.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Convidados especiais</h3><p>Autoridades e celebridades convidadas.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20Convidados%20especiais.">Quero este</a></div>
+        </li>
+        <li class="revela">
+          <div><h3>Público</h3><p>Convites limitados para assistir aos desfiles.</p></div>
+          <div class="valor"><a class="btn btn-linha" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Quero%20participar%20do%20Fashion%20Trade%20como%3A%20P%C3%BAblico.">Quero este</a></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <p class="marca">Anne Models<br>Management</p>
+        <p class="lema">Management · national · international · since 1995</p>
+      </div>
+      <div>
+        <h4>Agência</h4>
+        <ul>
+          <li><a href="../a-agencia/">A agência</a></li>
+          <li><a href="../staff/">Staff e filiados</a></li>
+          <li><a href="../castings/">Castings &amp; Booking</a></li>
+          <li><a href="./">Fashion Trade</a></li>
+          <li><a href="../trofeu-top-model/">Troféu Top Model</a></li>
+          <li><a href="../trade-sales/">Trade Sales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <ul>
+          <li><a href="../cursos/">Todos os cursos</a></li>
+          <li><a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
+          <li><a href="../cursos/integracao-profissional/">Integração Profissional</a></li>
+          <li><a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
+          <li><a href="../area-do-aluno/">Área do aluno</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <ul>
+          <li><a href="../servicos/">Serviços e preços</a></li>
+          <li><a href="../servicos/revista-krystal/">Revista Krystal</a></li>
+          <li><a href="../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
+          <li><a href="../servicos/lifestyle/">Portal Lifestyle</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato e redes</h4>
+        <ul>
+          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
+          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/annemodelsmanagement">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
+        </ul>
+        <address>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
+      </div>
+    </div>
+    <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
-      <span><a href="https://www.annemodels.com.br/privacidade/">Política de privacidade</a> · <a href="https://www.annemodels.com.br/termos/">Termos de uso</a></span>
+      <span><a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
     </div>
   </div>
 </footer>
-<a class="wa" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
-<script src="../assets/site.js"></script>
+
+<a class="whats" href="https://wa.me/5531996589729" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+</a>
+
+<script>
+document.documentElement.classList.add('js');
+requestAnimationFrame(function(){document.body.classList.add('pronto')});
+(function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
+  if(btn&&drawer){btn.addEventListener('click',function(){
+    var aberto=drawer.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.setAttribute('aria-label',aberto?'Fechar menu':'Abrir menu');
+  });}
+  var els=document.querySelectorAll('.revela');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('visivel')});return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
