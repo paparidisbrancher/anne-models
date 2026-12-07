@@ -16,7 +16,7 @@
 <link rel="icon" href="img/logo-an.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --branco:#ffffff; --off:#f7f5f1; --preto:#111110; --cinza:#5c5a56;
@@ -183,46 +183,166 @@ footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--
 img[src*="krystal.jpg"],img[src*="fashionmodels.jpg"],img[src*="lifestyle.jpg"]{object-fit:contain!important;background:#fff}
 img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
 @media(max-width:640px){.hero-foto img,.hero-fotos img{aspect-ratio:16/10;object-position:center 25%}}
+
+/* ===== padrão do artefato aprovado (print) 2026-12-07 =====
+   tokens: branco #FFFFFF · off #F7F4EE · escuro #14110C · tinta #16130E
+   dourado #A4834F (claro) / #C6A86B (escuro) · Newsreader + Manrope */
+:root{
+  --branco:#ffffff; --off:#f7f4ee; --preto:#16130e; --cinza:#474037;
+  --linha:rgba(22,19,14,.13); --dourado:#a4834f; --dourado-claro:#c6a86b;
+  --dark:#14110c; --dark-ink:#f5f0e4; --muted:#7e7462;
+  --serif:"Newsreader",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+}
+body{font-family:var(--sans);font-weight:400;color:var(--preto)}
+::selection{background:var(--dourado);color:#fff}
+:focus-visible{outline:2px solid var(--dourado);outline-offset:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:400}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:300;color:var(--dourado)}
+.kicker,.eyebrow{font-family:var(--sans);font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado)}
+.kicker::before{content:"";display:inline-block;width:34px;height:1px;background:currentColor;vertical-align:middle;margin-right:14px}
+.btn{min-height:54px;padding:0 26px;font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:0;text-transform:none;border-radius:999px;gap:10px}
+.btn-preto{background:var(--preto);color:#fff;border-color:var(--preto)}
+.btn-preto:hover{background:var(--dourado);border-color:var(--dourado)}
+.btn-linha{background:transparent;color:var(--preto);border-color:var(--linha)}
+.btn-linha:hover{background:transparent;border-color:var(--dourado);color:var(--dourado)}
+.btn-branco{background:#fff;color:var(--preto);border-color:#fff}
+.btn-branco:hover{background:var(--dourado-claro);border-color:var(--dourado-claro);color:var(--preto)}
+.btn-linha-branca{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-linha-branca:hover{background:rgba(255,255,255,.1);border-color:#fff;color:#fff}
+.btn-sm{min-height:44px;padding:0 18px;font-size:.88rem}
+.link-seta{font-family:var(--sans);font-size:.9rem;font-weight:800;letter-spacing:0;text-transform:none;color:var(--dourado);border-bottom:0}
+.link-seta:hover{text-decoration:underline;color:var(--dourado)}
+.logo b{font-family:var(--serif);font-weight:500;letter-spacing:.14em}
+.logo em{font-style:italic;font-weight:400;letter-spacing:0;text-transform:none;color:var(--dourado)}
+.menu{font-size:.84rem;font-weight:600;letter-spacing:0;text-transform:none;gap:.4rem}
+.menu a{padding:10px 11px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.menu a::after{display:none}
+.menu a:hover{background:rgba(164,131,79,.16)}
+.menu a.ativo,.menu a[aria-current="page"]{color:var(--dourado)}
+.nav .btn{min-height:46px;padding:0 20px;font-size:.88rem}
+.menu-btn{width:46px;height:46px;border:1px solid var(--linha);border-radius:999px;background:transparent;cursor:pointer;place-items:center;flex-shrink:0}
+.menu-btn i{display:block;width:18px;height:1px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
+@media(max-width:1099px){.menu{display:none}.menu-btn{display:grid}}
+@media(max-width:560px){.nav .btn{display:none}}
+.drawer,.painel-menu{display:none;position:fixed;inset:64px 12px auto 12px;z-index:59;background:#fff;border:1px solid var(--linha);border-radius:10px;box-shadow:0 18px 44px -22px rgba(40,30,12,.28);padding:10px;max-height:calc(100dvh - 84px);overflow:auto}
+.drawer.aberto,.painel-menu.aberto{display:block}
+.drawer .wrap{width:auto}
+.drawer-grade{gap:1.2rem}
+.drawer h4{font-family:var(--sans);font-size:.72rem;font-weight:800;letter-spacing:.16em;color:var(--dourado)}
+.drawer a{padding:8px 10px;border-radius:8px;color:var(--preto);font-weight:600;font-size:.95rem}
+.drawer a:hover{background:var(--off);color:var(--dourado)}
+.painel-menu a{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:.98rem;padding:13px 14px;min-height:48px;border-radius:8px;color:var(--preto)}
+.painel-menu a+a{border-top:1px solid rgba(22,19,14,.08)}
+.painel-menu a::after{content:"→";color:var(--dourado)}
+.painel-menu a:hover{background:var(--off);color:var(--dourado)}
+.hero{border-bottom:1px solid var(--linha)}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem);line-height:1.02;font-weight:400;text-transform:none;letter-spacing:-.01em;max-width:16ch}
+.lead,.sub{color:var(--cinza)}
+.crumb,.migalha{font-size:.8rem;font-weight:700;color:var(--muted)}
+.crumb a:hover,.migalha a:hover{color:var(--dourado)}
+.bloco-off{background:var(--off)}
+.cartao,.curso,.evento,.doc,.mod,.pick,.destaque,.regra,.bloco,.form-cartao,.aviso,.ficha,.painel{border-radius:6px}
+.cartao{background:#fff}
+footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
+.rodape h4{font-family:var(--sans);font-weight:800;letter-spacing:.16em}
+.rodape .marca{font-family:var(--serif)}
+.rodape li,.rodape .lema,.legal{color:var(--muted)}
+.rodape a:hover{color:var(--dourado)}
+.whats{width:auto;height:auto;min-height:54px;padding:0 22px;border-radius:999px;background:var(--preto);color:#fff;display:flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:800;font-size:.92rem;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 34px -12px rgba(20,16,8,.5);right:18px;bottom:18px}
+.whats:hover{background:var(--dourado);transform:none}
+.whats svg{width:20px;height:20px;flex-shrink:0}
+.letreiro div{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.35rem,3.4vw,2.1rem);letter-spacing:.02em;text-transform:none;color:var(--preto)}
+.stat b{font-family:var(--serif);font-weight:400}
+.stat span{color:var(--muted)}
+input,select,textarea{border-radius:6px;font-family:var(--sans)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
+
+/* Home igual ao print: topo transparente sobre a foto, hero foto+bloco escuro */
+header.topo-home{position:fixed;top:0;left:0;right:0;z-index:60;background:transparent;border-bottom:0;color:#fff;transition:background .35s,color .35s,box-shadow .35s}
+header.topo-home .nav{padding:14px 0}
+header.topo-home .logo{font-family:var(--serif);font-size:1.05rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+header.topo-home .logo em{color:var(--dourado-claro)}
+header.topo-home .menu a{color:#fff}
+header.topo-home .menu a:hover{background:rgba(164,131,79,.25)}
+header.topo-home .menu-btn{color:#fff;border-color:rgba(255,255,255,.4)}
+header.topo-home.solido{background:#fff;color:var(--preto);border-bottom:1px solid var(--linha);box-shadow:0 10px 30px -18px rgba(40,30,12,.35)}
+header.topo-home.solido .logo{color:var(--preto)}
+header.topo-home.solido .logo em{color:var(--dourado)}
+header.topo-home.solido .menu a{color:var(--preto)}
+header.topo-home.solido .menu-btn{color:var(--preto);border-color:var(--linha)}
+header.topo-home.solido .nav .btn{background:var(--preto);color:#fff;border-color:var(--preto)}
+header.topo-home.solido .nav .btn:hover{background:var(--dourado);border-color:var(--dourado)}
+.hero-home{position:relative;background:var(--dark);display:flex;align-items:flex-end;overflow:clip;aspect-ratio:21/9;min-height:560px;border-bottom:0;padding:0}
+.hero-home-foto{position:absolute;inset:0;margin:0}
+.hero-home-foto img{width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:grayscale(1) contrast(1.05)}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,5,.42) 0%,rgba(10,8,5,.06) 34%,rgba(10,8,5,.28) 62%,rgba(10,8,5,.78) 100%)}
+.hero-home-conteudo{position:relative;z-index:2;color:#fff;padding:110px 0 68px;width:min(1240px,92vw);margin:0 auto}
+.hero-home .kicker{color:var(--dourado-claro)}
+.hero-home h1{font-size:clamp(2.9rem,9vw,5.8rem);line-height:.98;letter-spacing:-.01em;font-weight:400;text-transform:none;max-width:12ch;margin-top:1.1rem;color:#fff}
+.hero-home h1 em{color:var(--dourado-claro)}
+.hero-home .sub{color:rgba(255,255,255,.88);font-size:1.07rem;max-width:35rem;margin-top:1.3rem}
+.hero-home .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
+@media(max-width:760px){
+  .hero-home{flex-direction:column;align-items:stretch;aspect-ratio:auto;min-height:0}
+  .hero-home-foto{position:relative;inset:auto;aspect-ratio:16/10}
+  .hero-home-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,5,.5),transparent 46%)}
+  .hero-veil{display:none}
+  .hero-home-conteudo{background:var(--dark);padding:36px 0 46px;width:auto;margin:0}
+  .hero-home-conteudo>*{margin-left:20px;margin-right:20px}
+  .hero-home h1{font-size:clamp(2.9rem,13vw,4rem)}
+  .hero-home .hero-ctas{flex-direction:column;align-items:flex-start}
+}
 </style>
 </head>
 <body>
 
-<header>
+<header class="topo-home" id="topoHome">
   <div class="wrap nav">
-    <a class="logo" href="#topo" aria-label="Anne Models Management">
-      <img src="img/logo-an.png" alt="">
-      <span><b>ANNE MODELS</b><span>Management</span></span>
-    </a>
+    <a class="logo" href="./" aria-label="Anne Models Management">ANNE <em>Models</em></a>
     <nav class="menu" aria-label="Principal">
-      <a href="#agencia">A agência</a>
-      <a href="#cursos">Cursos</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#eventos">Fashion Trade</a>
-      <a href="#contato">Contato</a>
+      <a href="a-agencia/">A agência</a>
+      <a href="cursos/">Cursos</a>
+      <a href="servicos/">Serviços</a>
+      <a href="castings/">Castings</a>
+      <a href="fashion-trade/">Fashion Trade</a>
+      <a href="contato/">Contato</a>
     </nav>
-    <a class="btn btn-preto" href="https://annemodels.com.br/cadastro/">Cadastre-se grátis</a>
+    <a class="btn btn-branco" href="cadastro/">Cadastre-se grátis →</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
+  </div>
+
+  <div class="painel-menu" id="drawer">
+      <a href="./">Início</a>
+      <a href="a-agencia/">A agência</a>
+      <a href="cursos/">Cursos</a>
+      <a href="servicos/">Serviços</a>
+      <a href="castings/">Castings</a>
+      <a href="fashion-trade/">Fashion Trade</a>
+      <a href="cadastro/">Cadastro gratuito</a>
+      <a href="staff/">Staff</a>
+      <a href="area-do-aluno/">Área do aluno</a>
+      <a href="trade-sales/">Trade Sales</a>
+      <a href="trofeu-top-model/">Troféu Top Model</a>
+      <a href="contato/">Contato</a>
   </div>
 </header>
 
 <main id="topo">
-  <div class="wrap hero">
-    <div class="hero-grade">
-      <div>
-        <p class="kicker">Modelos, manequins e atores · desde 1995</p>
-        <h1>Da primeira foto <em>à passarela.</em></h1>
-      </div>
-      <div>
-        <p class="sub">A Anne Models forma, agencia e projeta talentos de todas as idades e perfis, com método próprio, eventos de moda e conexões no Brasil e em Milão.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-preto" href="https://annemodels.com.br/cadastro/">Quero ser modelo →</a>
-          <a class="btn btn-linha" href="#empresas">Contratar talentos →</a>
-        </div>
-      </div>
-    </div>
-    <figure class="hero-foto">
+  <section class="hero-home">
+    <figure class="hero-home-foto">
       <img src="img/hero-editorial.jpg" alt="Modelo e modelo masculino em retrato preto e branco">
     </figure>
-  </div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-home-conteudo">
+      <p class="kicker">Anne Models Management · desde 1995</p>
+      <h1>Da primeira foto <em>à passarela.</em></h1>
+      <p class="sub">Modelos, manequins e atores de todas as idades e perfis — formação com método próprio, eventos de moda e conexões no Brasil e em Milão.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-branco" href="cadastro/">Quero ser modelo →</a>
+        <a class="btn btn-linha-branca" href="#empresas">Contratar talentos →</a>
+      </div>
+    </div>
+  </section>
 
   <div class="wrap stats">
     <div class="stats-grade">
@@ -436,13 +556,22 @@ img[src*="anne.jpg"],img[src*="anne-fundadora.jpg"]{object-position:center top}
 </footer>
 
 <a class="whats" href="https://wa.me/5531996589729" aria-label="WhatsApp da Anne Models">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg><span>WhatsApp</span>
 </a>
 
 <script>
 document.documentElement.classList.add('js');
 requestAnimationFrame(function(){document.body.classList.add('pronto')});
 (function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
+  if(btn&&drawer){btn.addEventListener('click',function(){
+    var aberto=drawer.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.setAttribute('aria-label',aberto?'Fechar menu':'Abrir menu');
+  });}
+  var topo=document.getElementById('topoHome');
+  function aoRolar(){if(topo){topo.classList.toggle('solido',window.scrollY>window.innerHeight*0.45);}}
+  window.addEventListener('scroll',aoRolar,{passive:true});aoRolar();
   var els=document.querySelectorAll('.revela');
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     els.forEach(function(e){e.classList.add('visivel')});return;
