@@ -187,12 +187,16 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 .stat span{color:var(--muted)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
+.menu-btn{display:grid;padding:0}
+footer{padding:0 0 5.5rem}
+.legal{margin-top:0;border-top:0}
+@media(max-width:1099px){.drawer,.painel-menu{padding-bottom:84px}}
 </style></head><body>
 <header><div class="wrap nav">
 <a class="logo" href="../" aria-label="Anne Models Management"><img src="../img/logo-an.png" alt=""><span><b>ANNE MODELS</b><span>Management</span></span></a>
 <nav class="menu" aria-label="Principal"><a href="../a-agencia/">A agência</a><a href="../cursos/">Cursos</a><a href="./" aria-current="page">Serviços</a><a href="../castings/">Castings</a><a href="../fashion-trade/">Fashion Trade</a><a href="../contato/">Contato</a></nav>
 <a class="btn btn-preto" href="../cadastro/">Cadastre-se grátis</a>
-<button class="menu-btn" aria-expanded="false" aria-controls="drawer">Menu</button></div>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button></div>
 <div class="drawer" id="drawer"><div class="wrap drawer-grade">
 <div><h4>Agência</h4><a href="../a-agencia/">A agência</a><a href="../staff/">Staff e filiados</a><a href="../castings/">Castings &amp; Booking</a><a href="../fashion-trade/">Fashion Trade</a><a href="../patrocinadores/">Patrocinadores</a><a href="../trofeu-top-model/">Troféu Top Model</a><a href="../trade-sales/">Trade Sales</a></div>
 <div><h4>Formação</h4><a href="../cursos/">Todos os cursos</a><a href="../inscricao/">Inscrição nos cursos</a><a href="../area-do-aluno/">Área do aluno</a></div>
