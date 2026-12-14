@@ -276,7 +276,7 @@ footer{padding:0 0 5.5rem}
         </div>
       </aside>
       <div class="form-cartao">
-        <iframe data-tally-src="https://tally.so/embed/QoRbqg?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" src="https://tally.so/embed/QoRbqg?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" title="Avaliação gratuita de perfil na Anne Models Management"></iframe>
+        <iframe data-tally-src="https://tally.so/embed/QoRbqg?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" title="Avaliação gratuita de perfil na Anne Models Management"></iframe>
         <div class="form-nota">
           <span>O formulário não carregou?</span>
           <a class="btn btn-linha btn-sm" href="https://tally.so/r/QoRbqg" target="_blank" rel="noopener">Abrir o formulário em nova aba</a>
@@ -340,6 +340,13 @@ document.documentElement.classList.add('js');
     });
   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+// Script do Tally: deixa o formulário na altura certa, sem rolagem interna. Se ele não carregar, abre o formulário com a altura fixa.
+(function(){
+  function abrir(){if(window.Tally)Tally.loadEmbeds();else document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function(f){f.src=f.dataset.tallySrc})}
+  var s=document.createElement('script');s.src='https://tally.so/widgets/embed.js';s.onload=abrir;s.onerror=abrir;document.body.appendChild(s);
 })();
 </script>
 </body>
