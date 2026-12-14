@@ -95,7 +95,7 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .produtos .preco{font-family:var(--serif);font-size:1.15rem;white-space:nowrap}
 @media(max-width:680px){
   .produtos li{grid-template-columns:2.2rem 1fr}
-  .produtos .val{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between;text-align:left}
+  .produtos .val{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;text-align:left}
 }
 
 /* Pix — bloco off-white */
@@ -216,6 +216,7 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
 </style>
+<link rel="stylesheet" href="../assets/galeria.css">
 </head>
 <body>
 
@@ -378,6 +379,34 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
     </div>
   </section>
 
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cabeca revela">
+        <div>
+          <p class="kicker">Camiseta oficial</p>
+          <h2>Do infantil <em>ao adulto</em></h2>
+        </div>
+        <p>Unissex, em branco ou preto. Adulto R$ 120 e infantil R$ 89.</p>
+      </div>
+      <div class="galeria revela" style="--alt:440px">
+        <ul class="galeria-trilho" tabindex="0" aria-label="Fotos da camiseta oficial">
+          <li><img src="../img/camisetas/modelo-01.jpg" alt="Menina com a camiseta branca infantil" width="239" height="496" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-02.jpg" alt="Menino com a camiseta preta infantil" width="232" height="496" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-03.jpg" alt="Adolescente com a camiseta branca e short jeans" width="238" height="496" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-04.jpg" alt="Rapaz com a camiseta preta" width="221" height="496" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-05.jpg" alt="Mulher com a camiseta branca e calça branca" width="236" height="496" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-06.jpg" alt="Homem com a camiseta preta e calça jeans" width="239" height="477" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-07.jpg" alt="Mulher plus size com a camiseta branca" width="230" height="499" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-08.jpg" alt="Menina com a camiseta preta e saia de tule" width="238" height="499" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-09.jpg" alt="Menino com a camiseta branca e calça jeans" width="217" height="499" loading="lazy"></li>
+          <li><img src="../img/camisetas/modelo-10.jpg" alt="Mulher com a camiseta preta e saia de couro" width="236" height="499" loading="lazy"></li>
+        </ul>
+        <div class="galeria-nav"><button type="button" aria-label="Fotos anteriores">←</button><button type="button" aria-label="Próximas fotos">→</button></div>
+      </div>
+      <p class="galeria-nota">Imagens ilustrativas.</p>
+    </div>
+  </section>
+
   <section class="bloco-off">
     <div class="wrap pix-grade">
       <div class="revela">
@@ -478,5 +507,6 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
+<script src="../assets/galeria.js" defer></script>
 </body>
 </html>

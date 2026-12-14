@@ -242,6 +242,7 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
 </style>
+<link rel="stylesheet" href="../assets/galeria.css">
 </head>
 <body>
 
@@ -385,6 +386,33 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
     </div>
   </section>
 
+  <section style="padding-bottom:0">
+    <div class="wrap">
+      <div class="cabeca revela">
+        <h2>Veja como <em>vai ser</em></h2>
+        <p>Da abertura à entrega dos certificados.</p>
+      </div>
+      <div class="galeria revela" style="--alt:320px">
+        <ul class="galeria-trilho" tabindex="0" aria-label="Imagens do Fashion Trade">
+          <li><img src="../img/fashion-trade/desfile.jpg" alt="Crianças, jovens e adultos com a camiseta da agência na passarela do Fashion Trade" width="576" height="329" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/luxo-no-lixo.jpg" alt="Abertura oficial: Luxo no Lixo, criatividade que transforma" width="307" height="302" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/camiseta.jpg" alt="Desfile com a camiseta da agência" width="309" height="302" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/terninho.jpg" alt="Desfile de terninho clássico" width="299" height="302" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/sem-padroes.jpg" alt="Moda sem padrões: plus size também é moda" width="281" height="343" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/artistas.jpg" alt="Apresentações artísticas de cantores e dançarinos" width="307" height="343" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/camarim.jpg" alt="Camarim completo para os modelos" width="391" height="238" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/book.jpg" alt="Treinamento, produção de book e gravação de vídeos e comerciais" width="388" height="238" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/dj.jpg" alt="DJ com músicas e divulgação do evento" width="239" height="310" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/patrocinadores.jpg" alt="Espaço exclusivo para patrocinadores" width="229" height="310" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/publico.jpg" alt="Público presente para prestigiar o evento" width="388" height="243" loading="lazy"></li>
+          <li><img src="../img/fashion-trade/certificados.jpg" alt="Entrega de certificados com a camiseta da agência" width="405" height="295" loading="lazy"></li>
+        </ul>
+        <div class="galeria-nav"><button type="button" aria-label="Fotos anteriores">←</button><button type="button" aria-label="Próximas fotos">→</button></div>
+      </div>
+      <p class="galeria-nota">Imagens ilustrativas.</p>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="cabeca revela">
@@ -509,5 +537,6 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
+<script src="../assets/galeria.js" defer></script>
 </body>
 </html>

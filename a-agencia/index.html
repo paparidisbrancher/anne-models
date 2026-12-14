@@ -236,6 +236,7 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
 </style>
+<link rel="stylesheet" href="../assets/galeria.css">
 </head>
 <body>
 
@@ -355,6 +356,24 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
         <h3>Vadú Braga</h3>
         <p>Jornalista responsável pelos portais TV Notícias e Edição Fofoca dos Famosos e Celebridades, e pela revista Fashion Models.</p>
       </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cabeca revela">
+        <h2>Conheça <em>a agência</em></h2>
+      </div>
+      <div class="galeria revela" style="--alt:600px">
+        <ul class="galeria-trilho" tabindex="0" aria-label="Conheça a agência">
+          <li><img src="../img/institucional/01-o-que-e-agencia-de-modelo.jpg" alt="O que é uma agência de modelo? É uma empresa especializada em conectar talentos do mundo da moda, arte e entretenimento com o mercado publicitário, artístico e de eventos." width="239" height="618" loading="lazy"></li>
+          <li><img src="../img/institucional/03-nossos-servicos-e-produtos.jpg" alt="Nossos serviços e produtos: comerciais de TV, teatro, TV e cinema, novelas, desfiles de passarela, catálogos editoriais, influenciadores e youtubers." width="228" height="618" loading="lazy"></li>
+          <li><img src="../img/institucional/08-nossa-equipe.jpg" alt="Nossa equipe: fotógrafos de moda, cinegrafistas, produção de fotos e vídeos, catálogos e desfiles." width="225" height="612" loading="lazy"></li>
+          <li><img src="../img/institucional/06-nossa-agenda-e-filiacoes.jpg" alt="Nossa agenda e filiações: nossos filiados são empresas de destaque na moda e na arte, como Fashion Models e Krystal." width="246" height="612" loading="lazy"></li>
+          <li><img src="../img/institucional/04-onde-encontrar-servicos.jpg" alt="Onde encontrar nossos serviços? No catálogo do WhatsApp comercial, (31) 99658-9729." width="234" height="618" loading="lazy"></li>
+        </ul>
+        <div class="galeria-nav"><button type="button" aria-label="Fotos anteriores">←</button><button type="button" aria-label="Próximas fotos">→</button></div>
+      </div>
     </div>
   </section>
 
@@ -482,5 +501,6 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
+<script src="../assets/galeria.js" defer></script>
 </body>
 </html>
