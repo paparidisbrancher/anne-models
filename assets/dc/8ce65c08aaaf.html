@@ -48,7 +48,7 @@ class Component extends DCLogic {
     const links = [['agencia', 'Agência', 'a-agencia/'], ['servicos', 'Serviços', 'servicos/'], ['cursos', 'Cursos', 'cursos/'], ['castings', 'Castings', 'castings/'], ['trade', 'Fashion Trade', 'fashion-trade/'], ['contato', 'Contatos', 'contato/'], ['aluno', 'Área do aluno', 'area-do-aluno/']]
       .map(([k, t, h]) => ({ t, h, cor: k === a ? '#80622a' : '#3b3a37', bd: k === a ? '#b08d57' : 'transparent', cur: k === a ? 'page' : undefined }));
     const { wide, aberto } = this.state;
-    return { cta: this.state.curto ? 'Cadastro' : 'Cadastre-se grátis', links, wide, narrow: !wide, painel: !wide && aberto, aberto, rotulo: aberto ? 'Fechar' : 'Menu', toggle: () => this.setState(s => ({ aberto: !s.aberto })) };
+    return { cta: this.state.curto ? 'Cadastro' : 'Avaliação gratuita', links, wide, narrow: !wide, painel: !wide && aberto, aberto, rotulo: aberto ? 'Fechar' : 'Menu', toggle: () => this.setState(s => ({ aberto: !s.aberto })) };
   }
 }
 </script>
