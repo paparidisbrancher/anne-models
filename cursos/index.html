@@ -138,15 +138,7 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .cta-final p{color:var(--cinza);max-width:48ch;margin:1.2rem 0 2rem}
 /* rodapé */
 footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
-.rodape{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:2.2rem}
-.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
-.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
-.rodape a:hover{color:var(--preto)}
-.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
-.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
 .legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
-@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.rodape{grid-template-columns:1fr}}
 .whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
 .whats:hover{background:var(--dourado);transform:translateY(-3px)}
 .whats svg{width:26px;height:26px;fill:currentColor}
@@ -242,10 +234,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:300;color:var(--dourado)}
 .cartao,.curso,.evento,.doc,.mod,.pick,.destaque,.regra,.bloco,.form-cartao,.aviso,.ficha,.painel{border-radius:6px}
 .cartao{background:#fff}
 footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
-.rodape h4{font-family:var(--sans);font-weight:800;letter-spacing:.16em}
-.rodape .marca{font-family:var(--serif)}
 .rodape li,.rodape .lema,.legal{color:var(--muted)}
-.rodape a:hover{color:var(--dourado)}
 .whats{width:auto;height:auto;min-height:54px;padding:0 22px;border-radius:999px;background:var(--preto);color:#fff;display:flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:800;font-size:.92rem;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 34px -12px rgba(20,16,8,.5);right:18px;bottom:18px}
 .whats:hover{background:var(--dourado);transform:none}
 .whats svg{width:20px;height:20px;flex-shrink:0}
@@ -254,6 +243,15 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 .stat span{color:var(--muted)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
+.drawer-grade{display:grid;grid-template-columns:repeat(4,1fr)}
+.drawer h4{text-transform:uppercase;margin-bottom:.9rem}
+.drawer a{display:block}
+@media(max-width:980px){.drawer-grade{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.drawer-grade{grid-template-columns:1fr}}
+.menu-btn{display:grid}
+footer{padding:0 0 5.5rem}
+.legal{margin-top:0;border-top:0}
+@media(max-width:1099px){.drawer,.painel-menu{padding-bottom:84px}}
 </style>
 </head>
 <body>
@@ -272,6 +270,42 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
       <a href="../contato/">Contato</a>
     </nav>
     <a class="btn btn-preto" href="../cadastro/">Avaliação gratuita</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu"><i></i></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <div class="wrap drawer-grade">
+      <div>
+        <h4>Agência</h4>
+        <a href="../a-agencia/">A agência</a>
+        <a href="../staff/">Staff e filiados</a>
+        <a href="../castings/">Castings &amp; Book</a>
+        <a href="../fashion-trade/">Fashion Trade</a>
+        <a href="../patrocinadores/">Patrocinadores</a>
+        <a href="../trofeu-top-model/">Troféu Top Model of the Year</a>
+        <a href="../trade-sales/">Trade Sales</a>
+      </div>
+      <div>
+        <h4>Formação</h4>
+        <a href="../cursos/">Todos os cursos</a>
+        <a href="../inscricao/">Inscrição nos cursos</a>
+        <a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a>
+        <a href="../cursos/integracao-profissional/">Integração Profissional</a>
+        <a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a>
+        <a href="../area-do-aluno/">Área do aluno</a>
+      </div>
+      <div>
+        <h4>Serviços e mídia</h4>
+        <a href="../servicos/">Serviços e preços</a>
+        <a href="../servicos/revista-krystal/">Revista Krystal</a>
+        <a href="../servicos/revista-fashion-models/">Revista Fashion Models</a>
+        <a href="../servicos/lifestyle/">Portal Lifestyle</a>
+      </div>
+      <div>
+        <h4>Comece aqui</h4>
+        <a href="../cadastro/">Avaliação gratuita</a>
+        <a href="../contato/">Contato</a>
+      </div>
+    </div>
   </div>
 </header>
 <main>
@@ -355,53 +389,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
 </main>
 <footer>
   <div class="wrap">
-    <div class="rodape">
-      <div>
-        <p class="marca">Anne Models<br>Management</p>
-        <p class="lema">Management · national · international · since 1995</p>
-      </div>
-      <div>
-        <h4>Agência</h4>
-        <ul>
-          <li><a href="../a-agencia/">A agência</a></li>
-          <li><a href="../staff/">Staff e filiados</a></li>
-          <li><a href="../castings/">Castings &amp; Booking</a></li>
-          <li><a href="../fashion-trade/">Fashion Trade</a></li>
-          <li><a href="../patrocinadores/">Patrocinadores</a></li>
-          <li><a href="../trofeu-top-model/">Troféu Top Model</a></li>
-          <li><a href="../trade-sales/">Trade Sales</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Formação</h4>
-        <ul>
-          <li><a href="../cursos/">Todos os cursos</a></li>
-          <li><a href="../inscricao/">Inscrição nos cursos</a></li>
-          <li><a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
-          <li><a href="../cursos/integracao-profissional/">Integração Profissional</a></li>
-          <li><a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
-          <li><a href="../area-do-aluno/">Área do aluno</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Serviços e mídia</h4>
-        <ul>
-          <li><a href="../servicos/">Serviços e preços</a></li>
-          <li><a href="../servicos/revista-krystal/">Revista Krystal</a></li>
-          <li><a href="../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
-          <li><a href="../servicos/lifestyle/">Portal Lifestyle</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contato e redes</h4>
-        <ul>
-          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
-          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
-          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a> · <a href="https://www.facebook.com/annemodelsmanagement">Facebook</a> · <a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
-          <li>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</li>
-        </ul>
-      </div>
-    </div>
     <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
       <span><a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
@@ -423,6 +410,16 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
     });
   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
+  btn.addEventListener('click',function(){
+    var aberto=drawer.classList.toggle('aberto');
+    btn.setAttribute('aria-expanded',aberto?'true':'false');
+    btn.setAttribute('aria-label',aberto?'Fechar menu':'Abrir menu');
+  });
 })();
 </script>
 </body>
