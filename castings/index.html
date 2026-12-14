@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castings · Anne Models Management</title>
+<title>Casting · Anne Models Management</title>
 <meta name="description" content="Modelos, atores, dançarinos e cantores para marcas, produtoras e eventos.">
 <link rel="canonical" href="https://annemodels.com.br/castings/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anne Models Management">
-<meta property="og:title" content="Castings · Anne Models Management">
+<meta property="og:title" content="Casting · Anne Models Management">
 <meta property="og:description" content="Modelos, atores, dançarinos e cantores para marcas, produtoras e eventos.">
 <meta property="og:url" content="https://annemodels.com.br/castings/">
 <meta property="og:image" content="https://annemodels.com.br/img/castmodelo.jpg">
@@ -92,9 +92,6 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .pick h3{font-size:1.55rem;margin-bottom:.5rem}
 .pick p{color:var(--cinza);margin-bottom:1.2rem}
 .pick .btn{padding:.7rem 1.4rem}
-.pick[aria-pressed="true"] figure{outline:2px solid var(--dourado);outline-offset:-2px}
-.pick[aria-pressed="true"] img{filter:grayscale(0)}
-.pick[aria-pressed="true"] .btn{background:var(--preto);color:#fff}
 .textcard{aspect-ratio:3/4;background:var(--preto);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;margin-bottom:1.3rem}
 .textcard b{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.08}
 .textcard span{letter-spacing:.3em;text-transform:uppercase;font-size:.68rem;color:var(--dourado-claro);margin-bottom:.7rem}
@@ -224,10 +221,10 @@ footer{padding:0 0 5.5rem}
       <span><b>ANNE MODELS</b><span>Management</span></span>
     </a>
     <nav class="menu" aria-label="Principal">
-      <a href="../a-agencia/">A agência</a>
+      <a href="../a-agencia/">Agência</a>
       <a href="../cursos/">Cursos</a>
       <a href="../servicos/">Serviços</a>
-      <a href="./" aria-current="page">Castings</a>
+      <a href="./" aria-current="page">Casting</a>
       <a href="../fashion-trade/">Fashion Trade</a>
       <a href="../contato/">Contato</a>
     </nav>
@@ -238,9 +235,9 @@ footer{padding:0 0 5.5rem}
     <div class="wrap drawer-grade">
       <div>
         <h4>Agência</h4>
-        <a href="../a-agencia/">A agência</a>
+        <a href="../a-agencia/">Agência</a>
         <a href="../staff/">Staff</a>
-        <a href="./">Castings &amp; Book</a>
+        <a href="./">Casting</a>
         <a href="../fashion-trade/">Fashion Trade</a>
         <a href="../patrocinadores/">Patrocinadores</a>
         <a href="../trofeu-top-model/">Troféu Top Model of the Year</a>
@@ -266,6 +263,8 @@ footer{padding:0 0 5.5rem}
         <h4>Comece aqui</h4>
         <a href="../cadastro/">Avaliação gratuita</a>
         <a href="../contato/">Contato</a>
+        <a href="../privacidade/">Política de privacidade</a>
+        <a href="../termos/">Termos de uso</a>
       </div>
     </div>
   </div>
@@ -275,12 +274,11 @@ footer{padding:0 0 5.5rem}
   <div class="wrap hero">
     <div class="hero-grade">
       <div>
-        <h1>Talentos com contrato <em>e segurança.</em></h1>
+        <h1>Modelos e artistas <em>para o seu trabalho</em></h1>
       </div>
       <div>
-        <p class="lead">A Anne Models faz a ponte entre o talento e o contratante, com contrato e segurança jurídica em cada trabalho. Selecione os perfis que procura para montar seu pacote de casting e envie pelo WhatsApp.</p>
+        <p class="lead">A Anne Models intermedeia o contato entre o profissional modelo e os contratantes publicitários: comercial, catálogo, editorial, desfile e vídeo.</p>
         <div class="docs">
-          <a class="link-seta" href="https://www.annemodels.com.br/arquivos/agenciamento-cast-gratuito.pdf?v=20261201">Agenciamento gratuito (PDF)</a>
           <a class="link-seta" href="https://www.annemodels.com.br/arquivos/autorizacao-uso-de-imagem.pdf?v=20261201">Autorização de uso de imagem (PDF)</a>
           <a class="link-seta" href="https://www.annemodels.com.br/arquivos/cartilha-representante-menor-artista.pdf?v=20261201">Cartilha do responsável pelo menor (PDF)</a>
         </div>
@@ -291,35 +289,28 @@ footer{padding:0 0 5.5rem}
   <section style="padding-top:0">
     <div class="wrap">
       <div class="perfis">
-        <article class="pick revela" data-name="Modelos e manequins" aria-pressed="false">
+        <article class="pick revela" data-name="Modelos e manequins">
           <figure><img src="../img/castmodelo.jpg" alt="Modelo sentada em cadeira preta" loading="lazy"></figure>
           <h3>Modelos e manequins</h3>
           <p>Perfis comerciais e de passarela.</p>
-          <button class="btn btn-linha" type="button">Selecionar perfil</button>
         </article>
-        <article class="pick revela" data-name="Atores e atrizes" aria-pressed="false">
+        <article class="pick revela" data-name="Atores e atrizes">
           <figure><img src="../img/castator.jpg" alt="Artista no palco com luz de cena" loading="lazy"></figure>
           <h3>Atores e atrizes</h3>
           <p>TV, cinema e publicidade.</p>
-          <button class="btn btn-linha" type="button">Selecionar perfil</button>
         </article>
-        <article class="pick revela" data-name="Dançarinos" aria-pressed="false">
+        <article class="pick revela" data-name="Dançarinos">
           <figure><img src="../img/danca-editorial.jpg" alt="Dançarino em movimento" loading="lazy" style="object-position:72% center"></figure>
           <h3>Dançarinos</h3>
           <p>Coreógrafos e intérpretes.</p>
-          <button class="btn btn-linha" type="button">Selecionar perfil</button>
         </article>
-        <article class="pick revela" data-name="Cantores e bandas" aria-pressed="false">
+        <article class="pick revela" data-name="Cantores e bandas">
           <div class="textcard"><span>Anne Models</span><b>Cantores<br>e bandas</b></div>
           <h3>Cantores e bandas</h3>
           <p>Artistas de vários estilos, adultos e infantis.</p>
-          <button class="btn btn-linha" type="button">Selecionar perfil</button>
         </article>
       </div>
-      <div class="selecionados">
-        <span id="picked-list" aria-live="polite">Nenhum perfil selecionado ainda</span>
-        <a class="btn btn-preto" id="picked-send" href="https://wa.me/5531996589729?text=Ol%C3%A1%21%20Sou%20contratante%20e%20quero%20solicitar%20talentos.">Solicitar talentos</a>
-      </div>
+      <div class="btns revela"><a class="btn btn-preto" href="../contato/">Falar com a agência</a></div>
     </div>
   </section>
 
@@ -373,7 +364,6 @@ footer{padding:0 0 5.5rem}
   <div class="wrap">
     <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
-      <span><a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
     </div>
   </div>
 </footer>
@@ -394,29 +384,6 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
   });}
 
   /* Seletor de perfis de casting — mesma lógica do site.js original */
-  var WA='https://wa.me/5531996589729?text=';
-  var picks=document.querySelectorAll('.pick');
-  var out=document.getElementById('picked-list');
-  var send=document.getElementById('picked-send');
-  function sync(){
-    var sel=[];
-    picks.forEach(function(p){if(p.getAttribute('aria-pressed')==='true')sel.push(p.dataset.name);});
-    if(!out)return;
-    out.textContent=sel.length?'Selecionados: '+sel.join(', '):'Nenhum perfil selecionado ainda';
-    var msg='Olá! Sou contratante e gostaria de solicitar um casting'+(sel.length?' com estes perfis: '+sel.join(', ')+'.':'.');
-    send.href=WA+encodeURIComponent(msg);
-  }
-  picks.forEach(function(p){
-    var b=p.querySelector('button');
-    b.addEventListener('click',function(){
-      var on=p.getAttribute('aria-pressed')!=='true';
-      p.setAttribute('aria-pressed',on?'true':'false');
-      b.textContent=on?'Selecionado ✓':'Selecionar perfil';
-      sync();
-    });
-  });
-  if(picks.length)sync();
-
   var els=document.querySelectorAll('.revela');
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     els.forEach(function(e){e.classList.add('visivel')});return;
