@@ -1,0 +1,17 @@
+/* Galerias de fotos: passa no dedo, nas setas do teclado ou nos botões */
+.cabeca{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:end;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.cabeca p{color:var(--cinza);max-width:44ch}
+@media(max-width:820px){.cabeca{grid-template-columns:1fr}}
+.galeria-trilho{display:flex;gap:16px;list-style:none;margin:0;padding:0 0 14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--dourado-claro) transparent}
+.galeria-trilho li{flex:none;margin:0;padding:0;border:0;scroll-snap-align:start}
+.galeria-trilho img{display:block;height:var(--alt);width:auto;max-width:calc(100vw - 48px);object-fit:cover;border-radius:6px}
+.galeria-trilho:focus-visible{outline:2px solid var(--dourado);outline-offset:4px}
+.galeria-nav{display:flex;gap:10px;margin-top:14px}
+.galeria-nav[hidden]{display:none}
+.galeria-nav button{width:46px;height:46px;border:1px solid var(--linha);border-radius:999px;background:transparent;color:var(--preto);font:500 1.15rem/1 var(--sans);cursor:pointer}
+.galeria-nav button:hover:not(:disabled){border-color:var(--dourado);color:var(--dourado)}
+.galeria-nav button:disabled{opacity:.35;cursor:default}
+.galeria-nota{font-size:.86rem;color:var(--muted);margin-top:12px}
+.com-arte{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(28px,5vw,72px)}
+.com-arte>img{width:300px;max-width:100%;height:auto;border-radius:6px}
+.com-arte>div:last-child{flex:0 1 560px}

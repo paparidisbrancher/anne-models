@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A agência · Anne Models Management</title>
-<meta name="description" content="A história da Anne Models Management e da fundadora Anne Mac Pherson, desde 1995.">
+<meta name="description" content="Agência de modelos, manequins e atores: formação profissional, agenciamento e eventos de moda.">
 <link rel="canonical" href="https://annemodels.com.br/a-agencia/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anne Models Management">
 <meta property="og:title" content="A agência · Anne Models Management">
-<meta property="og:description" content="A história da Anne Models Management e da fundadora Anne Mac Pherson, desde 1995.">
+<meta property="og:description" content="Agência de modelos, manequins e atores: formação profissional, agenciamento e eventos de moda.">
 <meta property="og:url" content="https://annemodels.com.br/a-agencia/">
-<meta property="og:image" content="https://annemodels.com.br/img/agencia-bastidores.jpg">
+<meta property="og:image" content="https://annemodels.com.br/img/anne.jpg">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../img/logo-an.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,16 +130,7 @@ details p{color:var(--cinza);margin-top:.9rem;max-width:62ch}
 
 /* Rodapé */
 footer{border-top:1px solid var(--linha);padding:4rem 0 2.5rem;background:var(--branco)}
-.rodape{display:grid;grid-template-columns:1.3fr .9fr .9fr .9fr 1.1fr;gap:2.5rem}
-.rodape h4{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:1.1rem;font-weight:500}
-.rodape li{list-style:none;margin-bottom:.55rem;color:var(--cinza)}
-.rodape a:hover{color:var(--preto)}
-.rodape address{font-style:normal;color:var(--cinza);margin-top:.8rem}
-.rodape .marca{font-family:var(--serif);font-size:1.6rem;line-height:1.2}
-.rodape .lema{color:var(--cinza);font-size:.9rem;margin-top:.6rem}
 .legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--cinza);font-size:.88rem}
-@media(max-width:900px){.rodape{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.rodape{grid-template-columns:1fr}}
 
 /* WhatsApp na paleta */
 .whats{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--preto);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:background .35s,transform .35s}
@@ -223,10 +214,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:300;color:var(--dourado)}
 .cartao,.curso,.evento,.doc,.mod,.pick,.destaque,.regra,.bloco,.form-cartao,.aviso,.ficha,.painel{border-radius:6px}
 .cartao{background:#fff}
 footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
-.rodape h4{font-family:var(--sans);font-weight:800;letter-spacing:.16em}
-.rodape .marca{font-family:var(--serif)}
 .rodape li,.rodape .lema,.legal{color:var(--muted)}
-.rodape a:hover{color:var(--dourado)}
 .whats{width:auto;height:auto;min-height:54px;padding:0 22px;border-radius:999px;background:var(--preto);color:#fff;display:flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:800;font-size:.92rem;border:1px solid rgba(255,255,255,.25);box-shadow:0 16px 34px -12px rgba(20,16,8,.5);right:18px;bottom:18px}
 .whats:hover{background:var(--dourado);transform:none}
 .whats svg{width:20px;height:20px;flex-shrink:0}
@@ -235,7 +223,12 @@ footer{background:#fff;border-top:1px solid rgba(22,19,14,.08)}
 .stat span{color:var(--muted)}
 input,select,textarea{border-radius:6px;font-family:var(--sans)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline-offset:1px}
+.menu-btn{display:grid}
+footer{padding:0 0 5.5rem}
+.legal{margin-top:0;border-top:0}
+@media(max-width:1099px){.drawer,.painel-menu{padding-bottom:84px}}
 </style>
+<link rel="stylesheet" href="../assets/galeria.css">
 </head>
 <body>
 
@@ -246,10 +239,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
       <span><b>ANNE MODELS</b><span>Management</span></span>
     </a>
     <nav class="menu" aria-label="Principal">
-      <a href="./" aria-current="page">A agência</a>
+      <a href="./" aria-current="page">Agência</a>
       <a href="../cursos/">Cursos</a>
       <a href="../servicos/">Serviços</a>
-      <a href="../castings/">Castings</a>
+      <a href="../castings/">Casting</a>
       <a href="../fashion-trade/">Fashion Trade</a>
       <a href="../contato/">Contato</a>
     </nav>
@@ -260,12 +253,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
     <div class="wrap drawer-grade">
       <div>
         <h4>Agência</h4>
-        <a href="./">A agência</a>
-        <a href="../staff/">Staff e filiados</a>
-        <a href="../castings/">Castings &amp; Booking</a>
+        <a href="./">Agência</a>
+        <a href="../staff/">Staff</a>
+        <a href="../castings/">Casting</a>
         <a href="../fashion-trade/">Fashion Trade</a>
         <a href="../patrocinadores/">Patrocinadores</a>
-        <a href="../trofeu-top-model/">Troféu Top Model</a>
+        <a href="../trofeu-top-model/">Troféu Top Model of the Year</a>
         <a href="../trade-sales/">Trade Sales</a>
       </div>
       <div>
@@ -288,37 +281,25 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
         <h4>Comece aqui</h4>
         <a href="../cadastro/">Cadastro gratuito</a>
         <a href="../contato/">Contato</a>
+        <a href="../privacidade/">Política de privacidade</a>
+        <a href="../termos/">Termos de uso</a>
       </div>
     </div>
   </div>
 </header>
 
 <main>
-  <div class="wrap hero">
+  <div class="wrap hero" style="padding-bottom:3.5rem">
     <div class="hero-grade">
       <div>
-        <p class="crumb"><a href="../">Início</a> / A agência</p>
-        <h1>Nascida em Alpinópolis, <em>presente nas capitais.</em></h1>
+        <h1>Agência de modelos, <em>manequins e atores</em></h1>
       </div>
       <div>
-        <p class="lead">Agência de modelos, manequins e atores fundada em 1995 no sul de Minas Gerais, com formação, agenciamento e eventos de moda em São Paulo, Belo Horizonte, Salvador e Milão.</p>
+        <p class="lead">Formação profissional, agenciamento e eventos de moda. Since 1995.</p>
         <div class="btns">
-          <a class="btn btn-preto" href="../cadastro/">Cadastre-se grátis</a>
           <a class="btn btn-linha" href="../cursos/">Ver os cursos</a>
         </div>
       </div>
-    </div>
-    <figure class="hero-foto">
-      <img src="../img/agencia-bastidores.jpg" alt="Bastidores de um desfile: modelos se maquiando diante do espelho com lâmpadas, ao lado da arara de roupas" width="1800" height="788">
-    </figure>
-  </div>
-
-  <div class="wrap stats">
-    <div class="stats-grade">
-      <div class="stat revela"><b>Desde 1995</b><span>Fundada no sul de Minas Gerais</span></div>
-      <div class="stat revela"><b>Alpinópolis/MG</b><span>Onde a agência nasceu</span></div>
-      <div class="stat revela"><b>6 meses a 80 anos</b><span>Sem limite de idade</span></div>
-      <div class="stat revela"><b>Capitais e Milão</b><span>São Paulo, Belo Horizonte, Salvador e Milão</span></div>
     </div>
   </div>
 
@@ -328,7 +309,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
       <div class="revela">
         <p class="kicker">Fundadora e CEO</p>
         <h2>Anne Mac <em>Pherson</em></h2>
-        <p class="lead">Há mais de 30 anos na moda, criou o Método Anne Mac Pherson e cobre eventos como colunista social no canal Lifestyle with Anne Mac Pherson.</p>
+        <p class="lead">Há mais de 30 anos na moda, criou o Método Anne Mac Pherson.</p>
         <ul class="papeis">
           <li>Agenciadora</li>
           <li>Produtora de eventos de moda</li>
@@ -345,16 +326,34 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
   <section class="bloco-off">
     <div class="wrap equipe">
       <div class="revela">
-        <p class="kicker">Equipe</p>
-        <h2 style="margin-top:.8rem">Equipe e <em>parceiros</em></h2>
-        <p class="lead">Profissionais filiados atuam com suas próprias empresas em fotografia, mídia, imprensa e eventos.</p>
-        <div class="btns"><a class="btn btn-linha" href="../staff/">Ver staff e filiados</a></div>
+        <p class="kicker">Staff</p>
+        <h2 style="margin-top:.8rem">A equipe <em>da agência</em></h2>
+        <p class="lead">As pessoas que fazem parte do Staff e a função de cada uma.</p>
+        <div class="btns"><a class="btn btn-linha" href="../staff/">Ver o Staff</a></div>
       </div>
       <article class="cartao revela">
         <p class="kicker">Jornalismo e mídia</p>
         <h3>Vadú Braga</h3>
-        <p>Jornalista responsável pelos portais TV Notícias e Edição Fofoca dos Famosos e Celebridades, e pela revista Fashion Models.</p>
+        <p>Mídia e cobertura ao vivo de eventos.</p>
       </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cabeca revela">
+        <h2>Conheça <em>a agência</em></h2>
+      </div>
+      <div class="galeria revela" style="--alt:600px">
+        <ul class="galeria-trilho" tabindex="0" aria-label="Conheça a agência">
+          <li><img src="../img/institucional/01-o-que-e-agencia-de-modelo.jpg" alt="O que é uma agência de modelo? É uma empresa especializada em conectar talentos do mundo da moda, arte e entretenimento com o mercado publicitário, artístico e de eventos." width="239" height="618" loading="lazy"></li>
+          <li><img src="../img/institucional/03-nossos-servicos-e-produtos.jpg" alt="Nossos serviços e produtos: comerciais de TV, teatro, TV e cinema, novelas, desfiles de passarela, catálogos editoriais, influenciadores e youtubers." width="228" height="618" loading="lazy"></li>
+          <li><img src="../img/institucional/08-nossa-equipe.jpg" alt="Nossa equipe: fotógrafos de moda, cinegrafistas, produção de fotos e vídeos, catálogos e desfiles." width="225" height="612" loading="lazy"></li>
+          <li><img src="../img/institucional/06-nossa-agenda-e-filiacoes.jpg" alt="Nossa agenda e filiações: nossos filiados são empresas de destaque na moda e na arte, como Fashion Models e Krystal." width="246" height="612" loading="lazy"></li>
+          <li><img src="../img/institucional/04-onde-encontrar-servicos.jpg" alt="Onde encontrar nossos serviços? No catálogo do WhatsApp comercial, (31) 99658-9729." width="234" height="618" loading="lazy"></li>
+        </ul>
+        <div class="galeria-nav"><button type="button" aria-label="Fotos anteriores">←</button><button type="button" aria-label="Próximas fotos">→</button></div>
+      </div>
     </div>
   </section>
 
@@ -369,10 +368,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
       <details>
         <summary>O que é o DRT e como obtê-lo?</summary>
         <p>Para modelos e manequins, o nome correto é RPMT, emitido pelo Ministério do Trabalho. São pedidos o CCT do curso, RG, CPF, comprovante de residência e outros documentos.</p>
-      </details>
-      <details>
-        <summary>Há limite de idade?</summary>
-        <p>Não. A agência atende de 6 meses a 80 anos, de qualquer etnia. O RPMT é exigido a partir de 16 anos; abaixo disso, é preciso autorização do responsável legal.</p>
       </details>
       <details>
         <summary>Por que estar em uma agência?</summary>
@@ -400,58 +395,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);outline
 
 <footer>
   <div class="wrap">
-    <div class="rodape">
-      <div>
-        <p class="marca">Anne Models<br>Management</p>
-        <p class="lema">Management · national · international · since 1995</p>
-      </div>
-      <div>
-        <h4>Agência</h4>
-        <ul>
-          <li><a href="./">A agência</a></li>
-          <li><a href="../staff/">Staff e filiados</a></li>
-          <li><a href="../castings/">Castings &amp; Booking</a></li>
-          <li><a href="../fashion-trade/">Fashion Trade</a></li>
-          <li><a href="../patrocinadores/">Patrocinadores</a></li>
-          <li><a href="../trofeu-top-model/">Troféu Top Model</a></li>
-          <li><a href="../trade-sales/">Trade Sales</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Formação</h4>
-        <ul>
-          <li><a href="../cursos/">Todos os cursos</a></li>
-          <li><a href="../inscricao/">Inscrição nos cursos</a></li>
-          <li><a href="../cursos/metodo-anne-mac-pherson/">Método Anne Mac Pherson</a></li>
-          <li><a href="../cursos/integracao-profissional/">Integração Profissional</a></li>
-          <li><a href="../cursos/recepcionistas-de-eventos/">Recepcionistas de eventos</a></li>
-          <li><a href="../area-do-aluno/">Área do aluno</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Serviços e mídia</h4>
-        <ul>
-          <li><a href="../servicos/">Serviços e preços</a></li>
-          <li><a href="../servicos/revista-krystal/">Revista Krystal</a></li>
-          <li><a href="../servicos/revista-fashion-models/">Revista Fashion Models</a></li>
-          <li><a href="../servicos/lifestyle/">Portal Lifestyle</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contato e redes</h4>
-        <ul>
-          <li><a href="https://wa.me/5531996589729">WhatsApp (31) 99658-9729</a></li>
-          <li><a href="mailto:annemodelsmanagement@gmail.com">annemodelsmanagement@gmail.com</a></li>
-          <li><a href="https://www.instagram.com/annemodelsmanagement/">Instagram</a></li>
-          <li><a href="https://www.facebook.com/annemodelsmanagement">Facebook</a></li>
-          <li><a href="https://www.youtube.com/@annemodelsmanagement">YouTube</a></li>
-        </ul>
-        <address>Av. Governador Valadares, 443<br>Centro · Alpinópolis/MG</address>
-      </div>
-    </div>
     <div class="legal">
       <span>Anne Models Management · CNPJ 49.330.189/0001-70 · Direitos autorais reservados (Lei 9.610)</span>
-      <span><a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a></span>
     </div>
   </div>
 </footer>
@@ -482,5 +427,6 @@ requestAnimationFrame(function(){document.body.classList.add('pronto')});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
+<script src="../assets/galeria.js" defer></script>
 </body>
 </html>
