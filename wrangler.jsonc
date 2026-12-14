@@ -13,6 +13,8 @@
   },
   // Bucket criado uma vez com: npx wrangler r2 bucket create anne-models-documentos
   "r2_buckets": [{ "binding": "DOCS", "bucket_name": "anne-models-documentos" }],
+  // Prévia das branches (npx wrangler preview): bloco obrigatório. Vazio de propósito: sem o bucket de documentos.
+  "previews": {},
   "routes": [
     { "pattern": "annemodels.com.br", "custom_domain": true },
     { "pattern": "www.annemodels.com.br", "custom_domain": true }
