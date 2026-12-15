@@ -1,5 +1,7 @@
-// Área de documentos com senha (/documentos/). O resto do site é servido direto dos assets.
-// Senha: secret DOCS_SENHA (npx wrangler secret put DOCS_SENHA). Arquivos enviados: R2 (binding DOCS).
+// Site fechado com senha até a Anne liberar (pedido de 15/12/2026): todo pedido passa pelo Worker.
+// Senha do site: secret SITE_SENHA (npx wrangler secret put SITE_SENHA); a senha de documentos também abre o site.
+// Para reabrir: tirar o bloco "site fechado" do fetch e voltar run_worker_first para só /documentos.
+// Área de documentos (/documentos/): secret DOCS_SENHA. Arquivos enviados: R2 (binding DOCS).
 // Qualquer usuário serve no login; só a senha é conferida.
 
 const MAX_BYTES = 20 * 1024 * 1024;
@@ -12,8 +14,18 @@ const FIXOS = [
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    if (!url.pathname.startsWith('/documentos')) return env.ASSETS.fetch(req);
-    if (!(await autorizado(req, env))) {
+    if (!url.pathname.startsWith('/documentos')) {
+      // site fechado
+      if (!(await autorizado(req, env.SITE_SENHA)) && !(await autorizado(req, env.DOCS_SENHA))) {
+        return new Response('Site em construção. Acesso só com senha.', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="Anne Models (em construção)", charset="UTF-8"', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
+      }
+      const r = await env.ASSETS.fetch(req);
+      const resp = new Response(r.body, r);
+      resp.headers.set('X-Robots-Tag', 'noindex, nofollow');
+      resp.headers.set('Cache-Control', 'private, no-store');
+      return resp;
+    }
+    if (!(await autorizado(req, env.DOCS_SENHA))) {
       return new Response('Senha necessária.', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="Documentos Anne Models", charset="UTF-8"', 'Cache-Control': 'no-store' } });
     }
     const p = url.pathname;
@@ -24,8 +36,7 @@ export default {
   },
 };
 
-async function autorizado(req, env) {
-  const senha = env.DOCS_SENHA;
+async function autorizado(req, senha) {
   if (!senha) return false; // sem senha configurada, fecha
   const h = req.headers.get('Authorization') || '';
   if (!h.startsWith('Basic ')) return false;

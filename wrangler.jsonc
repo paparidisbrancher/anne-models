@@ -1,6 +1,6 @@
 {
   // Site estático da Anne Models na Cloudflare (Workers com assets). Publicar: npx wrangler deploy
-  // O Worker (worker/index.js) só atende /documentos/ (área com senha); o resto vem direto dos assets.
+  // O Worker (worker/index.js) atende tudo enquanto o site estiver fechado com senha; reabrir: run_worker_first só com /documentos.
   "name": "anne-models",
   "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
@@ -9,7 +9,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash",
-    "run_worker_first": ["/documentos", "/documentos/*"]
+    "run_worker_first": ["/*"]
   },
   // Bucket criado uma vez com: npx wrangler r2 bucket create anne-models-documentos
   "r2_buckets": [{ "binding": "DOCS", "bucket_name": "anne-models-documentos" }],
